@@ -1,0 +1,44 @@
+[
+  {
+    "question": "In signal detection theory (SDT), which metric measures a participant's sensitivity independent of response bias?",
+    "options": ["Beta (β)", "d' (d-prime)", "Hit rate", "False alarm rate"],
+    "correct_index": 1,
+    "explanation": "d' (d-prime) measures the distance between the signal and noise distributions, reflecting true sensitivity independent of decision criterion (β)."
+  },
+  {
+    "question": "Which EEG event-related potential (ERP) component typically peaks around 300 ms post-stimulus and indexes attention allocation and context updating?",
+    "options": ["N170", "P300", "N400", "MMN"],
+    "correct_index": 1,
+    "explanation": "The P300 (P3b) is a positive deflection over parietal sites elicited during oddball paradigms, reflecting attentional resource allocation and working memory updating."
+  },
+  {
+    "question": "Which non-parametric test is the direct equivalent of a one-way independent-measures ANOVA?",
+    "options": ["Mann-Whitney U test", "Wilcoxon signed-rank test", "Kruskal-Wallis H test", "Friedman test"],
+    "correct_index": 2,
+    "explanation": "The Kruskal-Wallis H test compares medians/ranks across 3 or more independent groups, serving as the non-parametric counterpart to one-way ANOVA."
+  },
+  {
+    "question": "In Baddeley's model of working memory, which component temporarily integrates visual, spatial, and verbal information with long-term memory?",
+    "options": ["Phonological loop", "Visuospatial sketchpad", "Episodic buffer", "Central executive"],
+    "correct_index": 2,
+    "explanation": "Added in 2000, the episodic buffer is a limited-capacity temporary storage system that binds information across modalities into coherent episodes."
+  },
+  {
+    "question": "In a study testing response inhibition using the Stop-Signal Task, what does the Stop-Signal Reaction Time (SSRT) estimate?",
+    "options": ["Speed of motor execution", "Latency of the covert inhibitory process", "Sustained attention duration", "Working memory span"],
+    "correct_index": 1,
+    "explanation": "SSRT estimates the time required to cancel an already-initiated motor response based on the independent horse-race model."
+  },
+  {
+    "question": "Which Type I error control procedure adjusts p-values to control the False Discovery Rate (FDR) rather than the family-wise error rate?",
+    "options": ["Bonferroni correction", "Tukey HSD", "Benjamini-Hochberg procedure", "Scheffe test"],
+    "correct_index": 2,
+    "explanation": "Benjamini-Hochberg controls the expected proportion of false discoveries among rejected hypotheses, offering higher statistical power than Bonferroni."
+  },
+  {
+    "question": "Which brain region is most classically associated with the N400 ERP component during semantic violation processing?",
+    "options": ["Primary visual cortex (V1)", "Left temporal / inferior frontal network", "Cerebellum", "Superior colliculus"],
+    "correct_index": 1,
+    "explanation": "The N400 reflects semantic integration difficulty and is generated largely within left-lateralized temporal and inferior frontal cortical networks."
+  }
+]
