@@ -1,44 +1,74 @@
 [
   {
-    "question": "In signal detection theory (SDT), which metric measures a participant's sensitivity independent of response bias?",
+    "exam": "UGC NET Psychology",
+    "year": "Dec 2023 (Memory-Based)",
+    "question": "In signal detection theory (SDT), which metric measures sensitivity independent of response bias?",
     "options": ["Beta (β)", "d' (d-prime)", "Hit rate", "False alarm rate"],
     "correct_index": 1,
-    "explanation": "d' (d-prime) measures the distance between the signal and noise distributions, reflecting true sensitivity independent of decision criterion (β)."
+    "explanation": "Think of d' as how loud the 'signal' really is compared to 'noise' (ear sharpness). Beta is just how strict or trigger-happy your 'yes' button is!"
   },
   {
-    "question": "Which EEG event-related potential (ERP) component typically peaks around 300 ms post-stimulus and indexes attention allocation and context updating?",
-    "options": ["N170", "P300", "N400", "MMN"],
+    "exam": "UGC NET Paper 1",
+    "year": "June 2024 (Memory-Based)",
+    "question": "Which type of validity ensures that a research instrument actually measures the theoretical construct it claims to measure?",
+    "options": ["Face validity", "Construct validity", "Split-half reliability", "Ecological validity"],
     "correct_index": 1,
-    "explanation": "The P300 (P3b) is a positive deflection over parietal sites elicited during oddball paradigms, reflecting attentional resource allocation and working memory updating."
+    "explanation": "Face = 'looks right'; Construct = 'proves the theory right' (e.g., an anxiety scale correlates with other anxiety tests, not with height!)."
   },
   {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2024 (Concept PYQ)",
+    "question": "In the Stop-Signal Task for response inhibition, what does Stop-Signal Reaction Time (SSRT) estimate?",
+    "options": ["Speed of motor execution", "Latency of covert inhibition", "Sustained attention span", "Working memory capacity"],
+    "correct_index": 1,
+    "explanation": "Picture a horse race: 'GO' vs 'STOP'. You can't time the invisible STOP horse directly, so SSRT calculates how fast your brain hits the brakes!"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "June 2023 (Concept PYQ)",
+    "question": "In Baddeley's working memory model, which component binds visual, spatial & verbal info with long-term memory?",
+    "options": ["Phonological loop", "Visuospatial sketchpad", "Episodic buffer", "Central executive"],
+    "correct_index": 2,
+    "explanation": "Think of the Episodic Buffer as the video editor—combining sound (loop), visuals (sketchpad), and old clips (LTM) into one movie scene!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "Dec 2023 (Concept PYQ)",
+    "question": "Which sampling method divides a population into subgroups (strata) and randomly samples from each subgroup?",
+    "options": ["Snowball sampling", "Stratified random sampling", "Convenience sampling", "Purposive sampling"],
+    "correct_index": 1,
+    "explanation": "Imagine slicing a layered cake (strata: UG, PG, PhD) and taking a fair scoop from every layer so no group gets left out!"
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2023 (Concept PYQ)",
     "question": "Which non-parametric test is the direct equivalent of a one-way independent-measures ANOVA?",
     "options": ["Mann-Whitney U test", "Wilcoxon signed-rank test", "Kruskal-Wallis H test", "Friedman test"],
     "correct_index": 2,
-    "explanation": "The Kruskal-Wallis H test compares medians/ranks across 3 or more independent groups, serving as the non-parametric counterpart to one-way ANOVA."
+    "explanation": "Memory trick: 2 groups independent = Mann-Whitney. 3+ groups independent = Kruskal-Wallis (think 'K' for K groups!)."
   },
   {
-    "question": "In Baddeley's model of working memory, which component temporarily integrates visual, spatial, and verbal information with long-term memory?",
-    "options": ["Phonological loop", "Visuospatial sketchpad", "Episodic buffer", "Central executive"],
-    "correct_index": 2,
-    "explanation": "Added in 2000, the episodic buffer is a limited-capacity temporary storage system that binds information across modalities into coherent episodes."
-  },
-  {
-    "question": "In a study testing response inhibition using the Stop-Signal Task, what does the Stop-Signal Reaction Time (SSRT) estimate?",
-    "options": ["Speed of motor execution", "Latency of the covert inhibitory process", "Sustained attention duration", "Working memory span"],
+    "exam": "UGC NET Psychology",
+    "year": "Dec 2022 (Concept PYQ)",
+    "question": "Which ERP component peaks ~300 ms post-stimulus and indexes attention allocation & context updating?",
+    "options": ["N170 (faces)", "P300 (oddball)", "N400 (meaning)", "MMN (mismatch)"],
     "correct_index": 1,
-    "explanation": "SSRT estimates the time required to cancel an already-initiated motor response based on the independent horse-race model."
+    "explanation": "Hear beep-beep-BOOP? Your parietal cortex yells 'Hey, surprise!' at +300 ms → that's the P300!"
   },
   {
-    "question": "Which Type I error control procedure adjusts p-values to control the False Discovery Rate (FDR) rather than the family-wise error rate?",
-    "options": ["Bonferroni correction", "Tukey HSD", "Benjamini-Hochberg procedure", "Scheffe test"],
+    "exam": "UGC NET Paper 1",
+    "year": "June 2023 (Concept PYQ)",
+    "question": "In Bloom's Taxonomy (revised), which cognitive level represents the HIGHEST order of thinking?",
+    "options": ["Analyzing", "Evaluating", "Applying", "Creating"],
+    "correct_index": 3,
+    "explanation": "Climb the ladder: Remember → Understand → Apply → Analyze → Evaluate → CREATE (building something brand new sits at the top!)."
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2022 (Concept PYQ)",
+    "question": "Which correction procedure controls the False Discovery Rate (FDR) rather than the family-wise error rate?",
+    "options": ["Bonferroni", "Tukey HSD", "Benjamini-Hochberg", "Scheffe"],
     "correct_index": 2,
-    "explanation": "Benjamini-Hochberg controls the expected proportion of false discoveries among rejected hypotheses, offering higher statistical power than Bonferroni."
-  },
-  {
-    "question": "Which brain region is most classically associated with the N400 ERP component during semantic violation processing?",
-    "options": ["Primary visual cortex (V1)", "Left temporal / inferior frontal network", "Cerebellum", "Superior colliculus"],
-    "correct_index": 1,
-    "explanation": "The N400 reflects semantic integration difficulty and is generated largely within left-lateralized temporal and inferior frontal cortical networks."
+    "explanation": "Bonferroni is a strict bouncer (blocks almost everything). Benjamini-Hochberg controls the *proportion* of false alarms—more power, less strict!"
   }
 ]
