@@ -70,5 +70,29 @@
     "options": ["Bonferroni", "Tukey HSD", "Benjamini-Hochberg", "Scheffe"],
     "correct_index": 2,
     "explanation": "Bonferroni is a strict bouncer (blocks almost everything). Benjamini-Hochberg controls the *proportion* of false alarms—more power, less strict!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "2025 (Memory-Based)",
+    "question": "Arrange the 5 phases of Inquiry-Based Learning in order: A. Discussion, B. Orientation, C. Conceptualization, D. Conclusion, E. Investigation",
+    "options": ["A, B, C, D, E", "E, A, D, B, C", "B, C, E, D, A", "B, E, A, C, D"],
+    "correct_index": 2,
+    "explanation": "Think like a detective: Orient (spot the clue) -> Conceptualize (make a theory) -> Investigate (dig!) -> Conclude (solve) -> Discuss (report it!)."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "2025 (Memory-Based)",
+    "question": "Which of the following are core traits of the Case Study research method? A. Appreciative, B. Particularistic, C. Descriptive, D. Inductive, E. Mechanical",
+    "options": ["(A), (B), (C) only", "(B), (C), (D) only", "(C), (D), (E) only", "(A), (D), (E) only"],
+    "correct_index": 1,
+    "explanation": "A Case Study zooms in on ONE particular case, describes it deeply, and builds theory bottom-up (inductive). Nothing mechanical about it!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "2025 (Memory-Based)",
+    "question": "S1: A research hypothesis must be clear, testable & specific. S2: A Null Hypothesis (H0) claims there IS a significant difference between variables.",
+    "options": ["Both S1 and S2 are true", "Both S1 and S2 are false", "S1 is true, S2 is false", "S1 is false, S2 is true"],
+    "correct_index": 2,
+    "explanation": "Remember: 'Null' = ZERO = NO difference! S2 flips it. It's the Alternative Hypothesis (H1) that bets on a real difference."
   }
 ]
