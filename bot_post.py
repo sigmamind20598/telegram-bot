@@ -20,6 +20,23 @@ def send_telegram(method: str, payload: dict) -> dict:
     with urllib.request.urlopen(req, timeout=20) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
+def post_quiz(item: dict, label: str):
+    exam = item.get("exam", "Psych/CogSci")
+    year = item.get("year", "PYQ Concept")
+    poll_question = f"[{label} | {exam} | {year}]\n{item['question']}"[:300]
+    send_telegram(
+        "sendPoll",
+        {
+            "chat_id": CHAT_ID,
+            "question": poll_question,
+            "options": item["options"],
+            "type": "quiz",
+            "correct_option_id": item["correct_index"],
+            "explanation": item["explanation"][:200],
+            "is_anonymous": True,
+        },
+    )
+
 def main():
     if not BOT_TOKEN:
         print("Error: TELEGRAM_BOT_TOKEN environment variable is missing.", file=sys.stderr)
@@ -28,30 +45,16 @@ def main():
     with open("questions.json", "r", encoding="utf-8") as f:
         questions = json.load(f)
 
-    # Rotate deterministically by day of year so NET Psych -> Paper 1 -> GATE alternate daily
-    day_index = datetime.now(timezone.utc).timetuple().tm_yday % len(questions)
-    item = questions[day_index]
+    # 2 questions per day (60 questions = full 30-day cycle with no repeats!)
+    day_num = datetime.now(timezone.utc).timetuple().tm_yday
+    idx1 = (day_num * 2) % len(questions)
+    idx2 = (day_num * 2 + 1) % len(questions)
 
-    exam = item.get("exam", "Psych/CogSci")
-    year = item.get("year", "PYQ Concept")
+    post_quiz(questions[idx1], "Q1")
+    post_quiz(questions[idx2], "Q2")
 
-    # 1. Send Quiz Poll (Telegram question limit = 300 chars, explanation limit = 200 chars)
-    poll_question = f"[{exam} | {year}]\n{item['question']}"[:300]
-    poll_payload = {
-        "chat_id": CHAT_ID,
-        "question": poll_question,
-        "options": item["options"],
-        "type": "quiz",
-        "correct_option_id": item["correct_index"],
-        "explanation": item["explanation"][:200],
-        "is_anonymous": True,
-    }
-    send_telegram("sendPoll", poll_payload)
-
-    # 2. Send short follow-up CTA message
     cta_text = (
-        f"*{exam}* ({year})\n\n"
-        "Preparing for *GATE / UGC-NET Psychology* or *PhD Interviews* (IITs, IISc, NBRC, NIMHANS)?\n"
+        "Today's 2 quizzes are live! Preparing for *GATE / UGC-NET Psychology* or *PhD Interviews* (IITs, IISc, NBRC, NIMHANS)?\n\n"
         "• Faculty Mapping & Research News\n"
         "• Proposal Reviews & 1:1 Mock Interviews\n\n"
         f"Explore SigmaMind: {SITE_URL}"
@@ -65,7 +68,7 @@ def main():
             "disable_web_page_preview": True,
         },
     )
-    print(f"Successfully posted [{exam}] question #{day_index + 1} to {CHAT_ID}")
+    print(f"Successfully posted Q#{idx1 + 1} and Q#{idx2 + 1} to {CHAT_ID}")
 
 if __name__ == "__main__":
     main()
