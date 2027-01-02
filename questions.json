@@ -1,62 +1,3304 @@
 [
-  {"exam":"UGC NET Psychology","year":"Dec 2023","question":"In signal detection theory (SDT), which metric measures sensitivity independent of response bias?","options":["Beta (β)","d' (d-prime)","Hit rate","False alarm rate"],"correct_index":1,"explanation":"d' is how loud the 'signal' really is vs 'noise'. Beta is just how strict or trigger-happy your 'yes' button is!"},
-  {"exam":"UGC NET Paper 1","year":"2025 Memory-Based","question":"Arrange the 5 phases of Inquiry-Based Learning: A. Discussion, B. Orientation, C. Conceptualization, D. Conclusion, E. Investigation","options":["A, B, C, D, E","E, A, D, B, C","B, C, E, D, A","B, E, A, C, D"],"correct_index":2,"explanation":"Detective order: Orient -> Conceptualize -> Investigate -> Conclude -> Discuss!"},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2024 Concept","question":"In the Stop-Signal Task, what does Stop-Signal Reaction Time (SSRT) estimate?","options":["Motor execution speed","Latency of covert inhibition","Sustained attention span","Working memory span"],"correct_index":1,"explanation":"Horse-race model: GO vs STOP. You can't time the invisible STOP horse directly, so SSRT estimates how fast your brain hits the brakes!"},
-  {"exam":"UGC NET Paper 1","year":"2025 Memory-Based","question":"Which are core traits of the Case Study method? A. Appreciative, B. Particularistic, C. Descriptive, D. Inductive, E. Mechanical","options":["A, B, C only","B, C, D only","C, D, E only","A, D, E only"],"correct_index":1,"explanation":"A Case Study zooms in on ONE particular case, describes it deeply, and builds theory bottom-up (inductive)."},
-  {"exam":"UGC NET Psychology","year":"June 2023","question":"In Baddeley's working memory model, which component binds visual, spatial & verbal info with long-term memory?","options":["Phonological loop","Visuospatial sketchpad","Episodic buffer","Central executive"],"correct_index":2,"explanation":"Episodic Buffer = video editor combining sound (loop), visuals (sketchpad), and old clips (LTM) into one scene!"},
-  {"exam":"UGC NET Paper 1","year":"2025 Memory-Based","question":"S1: A hypothesis must be clear, testable & specific. S2: Null Hypothesis (H0) claims a significant difference exists.","options":["Both true","Both false","S1 true, S2 false","S1 false, S2 true"],"correct_index":2,"explanation":"'Null' = ZERO = NO difference! Alternative Hypothesis (H1) is the one betting on a real difference."},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2023 Concept","question":"Which non-parametric test is the direct equivalent of a one-way independent-measures ANOVA?","options":["Mann-Whitney U","Wilcoxon signed-rank","Kruskal-Wallis H","Friedman test"],"correct_index":2,"explanation":"2 independent groups = Mann-Whitney. 3+ independent groups = Kruskal-Wallis ('K' for K groups!)."},
-  {"exam":"UGC NET Paper 1","year":"June 2024 Concept","question":"Which validity ensures an instrument measures the theoretical construct it claims to measure?","options":["Face validity","Construct validity","Split-half reliability","Ecological validity"],"correct_index":1,"explanation":"Face = 'looks right'; Construct = 'proves the theory right' (convergent + discriminant evidence)."},
-  {"exam":"UGC NET Psychology","year":"Dec 2022","question":"Which ERP component peaks ~300 ms post-stimulus and indexes attention allocation & context updating?","options":["N170","P300","N400","MMN"],"correct_index":1,"explanation":"Hear beep-beep-BOOP? Your parietal cortex says 'Surprise!' at +300 ms -> P300!"},
-  {"exam":"UGC NET Paper 1","year":"Dec 2023 Concept","question":"Which sampling method divides a population into subgroups and randomly samples from each?","options":["Snowball sampling","Stratified random","Convenience sampling","Purposive sampling"],"correct_index":1,"explanation":"Slice a layered cake (strata) and take a fair scoop from every layer so no group is left out!"},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2022 Concept","question":"Which procedure controls the False Discovery Rate (FDR) rather than family-wise error rate?","options":["Bonferroni","Tukey HSD","Benjamini-Hochberg","Scheffe"],"correct_index":2,"explanation":"Bonferroni is a super-strict bouncer; Benjamini-Hochberg controls the proportion of false alarms with better power."},
-  {"exam":"UGC NET Paper 1","year":"June 2023 Concept","question":"In revised Bloom's Taxonomy, which cognitive level is the HIGHEST order of thinking?","options":["Analyzing","Evaluating","Applying","Creating"],"correct_index":3,"explanation":"Ladder: Remember -> Understand -> Apply -> Analyze -> Evaluate -> CREATE at the top!"},
-  {"exam":"UGC NET Psychology","year":"June 2022","question":"Which defense mechanism involves attributing one's own unacceptable impulses to others?","options":["Sublimation","Projection","Displacement","Reaction formation"],"correct_index":1,"explanation":"Projection = movie projector! You cast what's inside your mind onto the screen of someone else."},
-  {"exam":"UGC NET Paper 1","year":"Dec 2023 Concept","question":"Which level of teaching focuses on rote memorization and recall of facts (Herbart)?","options":["Memory level","Understanding level","Reflective level","Autonomous level"],"correct_index":0,"explanation":"Memory = Herbart (recall). Understanding = Morrison (grasp). Reflective = Hunt (critical thinking)."},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2024 Concept","question":"A positive correlation of r = +0.70 means variable X explains what % of variance in Y?","options":["70%","49%","35%","14%"],"correct_index":1,"explanation":"Variance explained = r squared (R^2)! 0.70 x 0.70 = 0.49 = 49%."},
-  {"exam":"UGC NET Paper 1","year":"June 2024 Concept","question":"Which fallacy occurs when someone attacks the person making an argument instead of the argument itself?","options":["Straw man","Ad hominem","Red herring","Slippery slope"],"correct_index":1,"explanation":"'Ad hominem' literally means 'to the person'—skipping logic to insult the speaker!"},
-  {"exam":"UGC NET Psychology","year":"Dec 2023","question":"Which schedule of reinforcement produces the HIGHEST resistance to extinction?","options":["Continuous","Fixed ratio","Fixed interval","Variable ratio"],"correct_index":3,"explanation":"Variable ratio = slot machine! You never know which pull wins, so you keep pulling."},
-  {"exam":"UGC NET Paper 1","year":"2025 Concept","question":"In Indian logic (Nyaya), which Pramana refers to knowledge gained through valid comparison or analogy?","options":["Pratyaksha","Anumana","Upamana","Shabda"],"correct_index":2,"explanation":"Upamana = comparison ('a wild cow looks like a domestic cow')."},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2023 Concept","question":"Which brain structure is primarily responsible for consolidating declarative (explicit) memories?","options":["Cerebellum","Amygdala","Hippocampus","Basal ganglia"],"correct_index":2,"explanation":"Hippocampus = 'Save button' for facts & events (like HM's case!)."},
-  {"exam":"UGC NET Paper 1","year":"June 2023 Concept","question":"Which digital platform by MoE hosts free MOOCs from Class 9 to Post-Graduation in India?","options":["SWAYAM","Shodhganga","e-ShodhSindhu","VIDWAN"],"correct_index":0,"explanation":"SWAYAM = Study Webs of Active-Learning for Young Aspiring Minds (India's MOOC hub)."},
-  {"exam":"UGC NET Psychology","year":"June 2023","question":"In Erikson's psychosocial theory, the crisis of 'Identity vs. Role Confusion' occurs during:","options":["Early childhood","School age","Adolescence","Young adulthood"],"correct_index":2,"explanation":"Teens ask 'Who am I?' -> Identity vs Role Confusion (fidelity is the virtue!)."},
-  {"exam":"UGC NET Paper 1","year":"Dec 2022 Concept","question":"What is the full form of 'Shodhganga' maintained by INFLIBNET?","options":["National Digital Library","Reservoir of Indian Theses","Open Journal Portal","Faculty Profile Database"],"correct_index":1,"explanation":"Think of the river Ganga carrying all Indian PhD theses into one open reservoir!"},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2022 Concept","question":"Cohen's d = 0.80 is conventionally interpreted as what effect size?","options":["Small","Medium","Large","Negligible"],"correct_index":2,"explanation":"Cohen's rule of thumb: 0.2 = Small, 0.5 = Medium, 0.8 = Large!"},
-  {"exam":"UGC NET Paper 1","year":"June 2024 Concept","question":"Which measure of central tendency is LEAST affected by extreme outliers?","options":["Mean","Median","Range","Standard deviation"],"correct_index":1,"explanation":"If Bill Gates walks into a room, the Mean salary explodes—the Median barely moves!"},
-  {"exam":"UGC NET Psychology","year":"Dec 2022","question":"In classical conditioning, presenting the CS repeatedly without the US leads to:","options":["Acquisition","Generalization","Extinction","Spontaneous recovery"],"correct_index":2,"explanation":"No food after the bell? Eventually the dog stops drooling -> Extinction!"},
-  {"exam":"UGC NET Paper 1","year":"Dec 2023 Concept","question":"Which communication barrier occurs due to differences in language meaning or jargon?","options":["Physical barrier","Semantic barrier","Psychological barrier","Mechanical barrier"],"correct_index":1,"explanation":"Semantic = meaning of words! Jargon causes semantic miscommunication."},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2024 Concept","question":"In ANOVA, the F-ratio is calculated as:","options":["MS_within / MS_between","MS_between / MS_within","SS_total / df","SD_between / SD_total"],"correct_index":1,"explanation":"F = Signal / Noise = Variance BETWEEN groups divided by variance WITHIN groups!"},
-  {"exam":"UGC NET Paper 1","year":"June 2023 Concept","question":"Which scale of measurement has a TRUE zero point?","options":["Nominal","Ordinal","Interval","Ratio"],"correct_index":3,"explanation":"Ratio has a real zero (height, reaction time = 0 ms means no time!). Celsius (interval) does not."},
-  {"exam":"UGC NET Psychology","year":"June 2022","question":"Damage to Wernicke's area typically produces:","options":["Non-fluent, effortful speech","Fluent but meaningless speech","Complete blindness","Loss of motor balance"],"correct_index":1,"explanation":"Broca = Broken speech (effortful). Wernicke = Word salad (fluent but makes no sense!)."},
-  {"exam":"UGC NET Paper 1","year":"Dec 2023 Concept","question":"Which international treaty specifically targets phasing out ozone-depleting substances (CFCs)?","options":["Kyoto Protocol","Montreal Protocol","Paris Agreement","Basel Convention"],"correct_index":1,"explanation":"Montreal = Ozone layer! Kyoto/Paris = Greenhouse gases / climate change."},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2023 Concept","question":"Which test compares the means of the SAME group measured across 3+ time points?","options":["Independent t-test","One-way ANOVA","Repeated-measures ANOVA","Chi-square test"],"correct_index":2,"explanation":"Same participants, 3+ time points (e.g., T0, T1, T2) -> Repeated-measures ANOVA!"},
-  {"exam":"UGC NET Paper 1","year":"2025 Concept","question":"Which type of evaluation happens DURING instruction to give ongoing feedback?","options":["Summative","Formative","Norm-referenced","Placement"],"correct_index":1,"explanation":"Formative = 'forming' learning as you go (quizzes). Summative = final exam 'sum' at the end!"},
-  {"exam":"UGC NET Psychology","year":"Dec 2023","question":"The tendency to attribute others' behavior to personality while blaming our own on the situation is:","options":["Self-serving bias","Actor-observer bias","Confirmation bias","Hindsight bias"],"correct_index":1,"explanation":"You're late = 'bad traffic'; they're late = 'lazy person' -> Actor-Observer bias!"},
-  {"exam":"UGC NET Paper 1","year":"June 2024 Concept","question":"What is the binary equivalent of decimal number 13?","options":["1011","1101","1110","1001"],"correct_index":1,"explanation":"8 + 4 + 0 + 1 = 13 -> 1101!"},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2022 Concept","question":"Which type of reliability is measured by Cronbach's alpha?","options":["Test-retest","Inter-rater","Internal consistency","Parallel forms"],"correct_index":2,"explanation":"Cronbach's alpha checks whether all items on a questionnaire 'sing the same tune'."},
-  {"exam":"UGC NET Paper 1","year":"Dec 2022 Concept","question":"Which ancient Indian university was famous for Buddhist studies and located in present-day Bihar?","options":["Takshashila","Nalanda","Vallabhi","Ujjain"],"correct_index":1,"explanation":"Nalanda (Bihar) had a massive 9-story library; Takshashila is in present-day Pakistan."},
-  {"exam":"UGC NET Psychology","year":"June 2023","question":"Which neurotransmitter is most strongly linked to reward prediction error and Parkinson's disease?","options":["Serotonin","Dopamine","Acetylcholine","GABA"],"correct_index":1,"explanation":"Dopamine drives reward/motivation (mesolimbic) AND smooth movement (nigrostriatal)!"},
-  {"exam":"UGC NET Paper 1","year":"June 2023 Concept","question":"In research ethics, copying your own previously published work without citation is called:","options":["Fabrication","Self-plagiarism","Falsification","Redundant coding"],"correct_index":1,"explanation":"Yes, you can even plagiarize yourself—reusing old published text without citing it is self-plagiarism!"},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2024 Concept","question":"Type II error (Beta) occurs when a researcher:","options":["Rejects a true H0","Fails to reject a false H0","Rejects a false H0","Uses a two-tailed test"],"correct_index":1,"explanation":"Type I = False Alarm (convicting an innocent). Type II = Miss (letting a guilty effect walk free!)."},
-  {"exam":"UGC NET Paper 1","year":"Dec 2023 Concept","question":"Which statutory body oversees higher education accreditation and grading (A++, A+, etc.) in India?","options":["AICTE","NAAC","NCTE","ICMR"],"correct_index":1,"explanation":"NAAC = National Assessment and Accreditation Council (gives university grades!)."},
-  {"exam":"UGC NET Psychology","year":"Dec 2022","question":"According to Piaget, object permanence develops during which stage?","options":["Sensorimotor","Preoperational","Concrete operational","Formal operational"],"correct_index":0,"explanation":"Peek-a-boo stops fooling babies in the Sensorimotor stage (0-2 yrs)!"},
-  {"exam":"UGC NET Paper 1","year":"June 2024 Concept","question":"Which memory is volatile (loses data when power is turned off)?","options":["ROM","SSD","RAM","Hard Disk"],"correct_index":2,"explanation":"RAM = your desk (cleared when you turn off the PC). ROM/SSD = filing cabinet!"},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2023 Concept","question":"In a normal distribution, roughly what % of scores fall within ±1 SD of the mean?","options":["50%","68%","95%","99.7%"],"correct_index":1,"explanation":"Empirical rule: 68 - 95 - 99.7 for ±1, ±2, ±3 SD!"},
-  {"exam":"UGC NET Paper 1","year":"2025 Concept","question":"In Indian logic (Nyaya), 'smoke on the hill implies fire' is an example of:","options":["Pratyaksha","Anumana","Upamana","Arthapatti"],"correct_index":1,"explanation":"Anumana = inference! You see smoke, infer fire."},
-  {"exam":"UGC NET Psychology","year":"June 2022","question":"The bystander effect is primarily explained by:","options":["Social facilitation","Diffusion of responsibility","Group polarization","Cognitive dissonance"],"correct_index":1,"explanation":"More bystanders = 'someone else will help' -> Diffusion of responsibility!"},
-  {"exam":"UGC NET Paper 1","year":"Dec 2023 Concept","question":"Which variable is deliberately manipulated by the researcher in an experiment?","options":["Dependent variable","Independent variable","Confounding variable","Criterion variable"],"correct_index":1,"explanation":"IV = 'I vary' (the cause). DV = 'Data measured' (the effect)!"},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2022 Concept","question":"Which EEG frequency band (4–8 Hz) over frontal midline sites is strongly linked to cognitive control & memory?","options":["Delta","Theta","Alpha","Gamma"],"correct_index":1,"explanation":"Mnemonic: Delta=Deep sleep, Theta=Thinking/memory (4-8 Hz), Alpha=Relaxed eyes closed (8-12 Hz)."},
-  {"exam":"UGC NET Paper 1","year":"June 2023 Concept","question":"Which of these is a synchronous online communication tool?","options":["Email","Discussion forum","Live video conference","Recorded lecture"],"correct_index":2,"explanation":"Synchronous = SAME time (live Zoom/Meet). Asynchronous = Anytime (email/recordings)."},
-  {"exam":"UGC NET Psychology","year":"Dec 2023","question":"In Beck's cognitive triad of depression, negative views are held about:","options":["Past, present, future","Self, world, future","Family, friends, work","Body, mind, spirit"],"correct_index":1,"explanation":"Beck's Triad: 'I am worthless' (Self), 'Life is unfair' (World), 'It will never improve' (Future)."},
-  {"exam":"UGC NET Paper 1","year":"Dec 2022 Concept","question":"Which Indian policy introduced the 5+3+3+4 curricular structure?","options":["NPE 1968","NPE 1986","NEP 2020","NCF 2005"],"correct_index":2,"explanation":"NEP 2020 replaced 10+2 with 5+3+3+4!"},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2024 Concept","question":"In factor analysis, what does an eigenvalue > 1.0 represent (Kaiser criterion)?","options":["Sample size rule","Retain factor explaining >1 variable's variance","Significant p-value","Zero multicollinearity"],"correct_index":1,"explanation":"Kaiser rule: Keep a factor only if it pulls more weight than a single raw variable (eigenvalue > 1)!"},
-  {"exam":"UGC NET Paper 1","year":"June 2024 Concept","question":"What does 'HTTP' stand for in web URLs?","options":["HyperText Transfer Protocol","High-level Text Transmission Process","Hyperlink Transfer Program","Host Text Tracking Protocol"],"correct_index":0,"explanation":"HTTP = HyperText Transfer Protocol (add 'S' for Secure encrypted HTTPS!)."},
-  {"exam":"UGC NET Psychology","year":"June 2023","question":"Which phenomenon explains why we remember incomplete tasks better than completed ones?","options":["Primacy effect","Zeigarnik effect","Stroop effect","Hawthorne effect"],"correct_index":1,"explanation":"Cliffhangers stick in your brain! That's the Zeigarnik effect (unfinished business stays open)."},
-  {"exam":"UGC NET Paper 1","year":"Dec 2023 Concept","question":"Which type of research is aimed at solving an immediate, local classroom or workplace problem?","options":["Basic research","Action research","Historical research","Ex post facto research"],"correct_index":1,"explanation":"Action research = Plan -> Act -> Observe -> Reflect (fix an immediate practical problem!)."},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2023 Concept","question":"Which statistical power level is conventionally considered the minimum standard in psychology?","options":["0.20","0.50","0.80","0.99"],"correct_index":2,"explanation":"Standard G*Power default: alpha = 0.05, power (1 - beta) = 0.80 (80% chance to detect a real effect!)."},
-  {"exam":"UGC NET Paper 1","year":"2025 Concept","question":"In a classroom, noise from a construction site outside is an example of:","options":["Semantic noise","Physical noise","Physiological noise","Psychological noise"],"correct_index":1,"explanation":"Loud construction = external Physical noise! Headache = Physiological; daydreaming = Psychological."},
-  {"exam":"UGC NET Psychology","year":"Dec 2022","question":"Which attachment style in Ainsworth's Strange Situation shows distress on separation and is easily comforted on return?","options":["Secure","Avoidant","Ambivalent","Disorganized"],"correct_index":0,"explanation":"Secure = misses mom when she leaves, calms right down when she's back (safe base!)."},
-  {"exam":"UGC NET Paper 1","year":"June 2023 Concept","question":"Which SDG (Sustainable Development Goal) specifically focuses on 'Quality Education'?","options":["SDG 2","SDG 4","SDG 7","SDG 13"],"correct_index":1,"explanation":"SDG 4 = Quality Education (remember '4' for schools/learning!)."},
-  {"exam":"GATE Psychology (XH-C5)","year":"GATE 2022 Concept","question":"In classical conditioning, the curve showing learning growth across paired trials is called:","options":["Forgetting curve","Acquisition curve","Extinction curve","Normal curve"],"correct_index":1,"explanation":"Acquisition = gaining the association trial by trial until it plateaus!"},
-  {"exam":"UGC NET Paper 1","year":"Dec 2023 Concept","question":"Which logical term refers to the 'subject' of the conclusion in a categorical syllogism?","options":["Major term","Minor term","Middle term","Copula"],"correct_index":1,"explanation":"Subject of conclusion = Minor term; Predicate of conclusion = Major term; Bridge in premises = Middle term!"}
+  {
+    "exam": "UGC NET Psychology",
+    "year": "Dec 2023",
+    "question": "In signal detection theory (SDT), which metric measures sensitivity independent of response bias?",
+    "options": [
+      "Beta (β)",
+      "d' (d-prime)",
+      "Hit rate",
+      "False alarm rate"
+    ],
+    "correct_index": 1,
+    "explanation": "d' is how loud the 'signal' really is vs 'noise'. Beta is just how strict or trigger-happy your 'yes' button is!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "2025 Memory-Based",
+    "question": "Arrange the 5 phases of Inquiry-Based Learning: A. Discussion, B. Orientation, C. Conceptualization, D. Conclusion, E. Investigation",
+    "options": [
+      "A, B, C, D, E",
+      "E, A, D, B, C",
+      "B, C, E, D, A",
+      "B, E, A, C, D"
+    ],
+    "correct_index": 2,
+    "explanation": "Detective order: Orient -> Conceptualize -> Investigate -> Conclude -> Discuss!"
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2024 Concept",
+    "question": "In the Stop-Signal Task, what does Stop-Signal Reaction Time (SSRT) estimate?",
+    "options": [
+      "Motor execution speed",
+      "Latency of covert inhibition",
+      "Sustained attention span",
+      "Working memory span"
+    ],
+    "correct_index": 1,
+    "explanation": "Horse-race model: GO vs STOP. You can't time the invisible STOP horse directly, so SSRT estimates how fast your brain hits the brakes!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "2025 Memory-Based",
+    "question": "Which are core traits of the Case Study method? A. Appreciative, B. Particularistic, C. Descriptive, D. Inductive, E. Mechanical",
+    "options": [
+      "A, B, C only",
+      "B, C, D only",
+      "C, D, E only",
+      "A, D, E only"
+    ],
+    "correct_index": 1,
+    "explanation": "A Case Study zooms in on ONE particular case, describes it deeply, and builds theory bottom-up (inductive)."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "June 2023",
+    "question": "In Baddeley's working memory model, which component binds visual, spatial & verbal info with long-term memory?",
+    "options": [
+      "Phonological loop",
+      "Visuospatial sketchpad",
+      "Episodic buffer",
+      "Central executive"
+    ],
+    "correct_index": 2,
+    "explanation": "Episodic Buffer = video editor combining sound (loop), visuals (sketchpad), and old clips (LTM) into one scene!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "2025 Memory-Based",
+    "question": "S1: A hypothesis must be clear, testable & specific. S2: Null Hypothesis (H0) claims a significant difference exists.",
+    "options": [
+      "Both true",
+      "Both false",
+      "S1 true, S2 false",
+      "S1 false, S2 true"
+    ],
+    "correct_index": 2,
+    "explanation": "'Null' = ZERO = NO difference! Alternative Hypothesis (H1) is the one betting on a real difference."
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2023 Concept",
+    "question": "Which non-parametric test is the direct equivalent of a one-way independent-measures ANOVA?",
+    "options": [
+      "Mann-Whitney U",
+      "Wilcoxon signed-rank",
+      "Kruskal-Wallis H",
+      "Friedman test"
+    ],
+    "correct_index": 2,
+    "explanation": "2 independent groups = Mann-Whitney. 3+ independent groups = Kruskal-Wallis ('K' for K groups!)."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "June 2024 Concept",
+    "question": "Which validity ensures an instrument measures the theoretical construct it claims to measure?",
+    "options": [
+      "Face validity",
+      "Construct validity",
+      "Split-half reliability",
+      "Ecological validity"
+    ],
+    "correct_index": 1,
+    "explanation": "Face = 'looks right'; Construct = 'proves the theory right' (convergent + discriminant evidence)."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "Dec 2022",
+    "question": "Which ERP component peaks ~300 ms post-stimulus and indexes attention allocation & context updating?",
+    "options": [
+      "N170",
+      "P300",
+      "N400",
+      "MMN"
+    ],
+    "correct_index": 1,
+    "explanation": "Hear beep-beep-BOOP? Your parietal cortex says 'Surprise!' at +300 ms -> P300!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "Dec 2023 Concept",
+    "question": "Which sampling method divides a population into subgroups and randomly samples from each?",
+    "options": [
+      "Snowball sampling",
+      "Stratified random",
+      "Convenience sampling",
+      "Purposive sampling"
+    ],
+    "correct_index": 1,
+    "explanation": "Slice a layered cake (strata) and take a fair scoop from every layer so no group is left out!"
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2022 Concept",
+    "question": "Which procedure controls the False Discovery Rate (FDR) rather than family-wise error rate?",
+    "options": [
+      "Bonferroni",
+      "Tukey HSD",
+      "Benjamini-Hochberg",
+      "Scheffe"
+    ],
+    "correct_index": 2,
+    "explanation": "Bonferroni is a super-strict bouncer; Benjamini-Hochberg controls the proportion of false alarms with better power."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "June 2023 Concept",
+    "question": "In revised Bloom's Taxonomy, which cognitive level is the HIGHEST order of thinking?",
+    "options": [
+      "Analyzing",
+      "Evaluating",
+      "Applying",
+      "Creating"
+    ],
+    "correct_index": 3,
+    "explanation": "Ladder: Remember -> Understand -> Apply -> Analyze -> Evaluate -> CREATE at the top!"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "June 2022",
+    "question": "Which defense mechanism involves attributing one's own unacceptable impulses to others?",
+    "options": [
+      "Sublimation",
+      "Projection",
+      "Displacement",
+      "Reaction formation"
+    ],
+    "correct_index": 1,
+    "explanation": "Projection = movie projector! You cast what's inside your mind onto the screen of someone else."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "Dec 2023 Concept",
+    "question": "Which level of teaching focuses on rote memorization and recall of facts (Herbart)?",
+    "options": [
+      "Memory level",
+      "Understanding level",
+      "Reflective level",
+      "Autonomous level"
+    ],
+    "correct_index": 0,
+    "explanation": "Memory = Herbart (recall). Understanding = Morrison (grasp). Reflective = Hunt (critical thinking)."
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2024 Concept",
+    "question": "A positive correlation of r = +0.70 means variable X explains what % of variance in Y?",
+    "options": [
+      "70%",
+      "49%",
+      "35%",
+      "14%"
+    ],
+    "correct_index": 1,
+    "explanation": "Variance explained = r squared (R^2)! 0.70 x 0.70 = 0.49 = 49%."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "June 2024 Concept",
+    "question": "Which fallacy occurs when someone attacks the person making an argument instead of the argument itself?",
+    "options": [
+      "Straw man",
+      "Ad hominem",
+      "Red herring",
+      "Slippery slope"
+    ],
+    "correct_index": 1,
+    "explanation": "'Ad hominem' literally means 'to the person'—skipping logic to insult the speaker!"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "Dec 2023",
+    "question": "Which schedule of reinforcement produces the HIGHEST resistance to extinction?",
+    "options": [
+      "Continuous",
+      "Fixed ratio",
+      "Fixed interval",
+      "Variable ratio"
+    ],
+    "correct_index": 3,
+    "explanation": "Variable ratio = slot machine! You never know which pull wins, so you keep pulling."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "2025 Concept",
+    "question": "In Indian logic (Nyaya), which Pramana refers to knowledge gained through valid comparison or analogy?",
+    "options": [
+      "Pratyaksha",
+      "Anumana",
+      "Upamana",
+      "Shabda"
+    ],
+    "correct_index": 2,
+    "explanation": "Upamana = comparison ('a wild cow looks like a domestic cow')."
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2023 Concept",
+    "question": "Which brain structure is primarily responsible for consolidating declarative (explicit) memories?",
+    "options": [
+      "Cerebellum",
+      "Amygdala",
+      "Hippocampus",
+      "Basal ganglia"
+    ],
+    "correct_index": 2,
+    "explanation": "Hippocampus = 'Save button' for facts & events (like HM's case!)."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "June 2023 Concept",
+    "question": "Which digital platform by MoE hosts free MOOCs from Class 9 to Post-Graduation in India?",
+    "options": [
+      "SWAYAM",
+      "Shodhganga",
+      "e-ShodhSindhu",
+      "VIDWAN"
+    ],
+    "correct_index": 0,
+    "explanation": "SWAYAM = Study Webs of Active-Learning for Young Aspiring Minds (India's MOOC hub)."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "June 2023",
+    "question": "In Erikson's psychosocial theory, the crisis of 'Identity vs. Role Confusion' occurs during:",
+    "options": [
+      "Early childhood",
+      "School age",
+      "Adolescence",
+      "Young adulthood"
+    ],
+    "correct_index": 2,
+    "explanation": "Teens ask 'Who am I?' -> Identity vs Role Confusion (fidelity is the virtue!)."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "Dec 2022 Concept",
+    "question": "What is the full form of 'Shodhganga' maintained by INFLIBNET?",
+    "options": [
+      "National Digital Library",
+      "Reservoir of Indian Theses",
+      "Open Journal Portal",
+      "Faculty Profile Database"
+    ],
+    "correct_index": 1,
+    "explanation": "Think of the river Ganga carrying all Indian PhD theses into one open reservoir!"
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2022 Concept",
+    "question": "Cohen's d = 0.80 is conventionally interpreted as what effect size?",
+    "options": [
+      "Small",
+      "Medium",
+      "Large",
+      "Negligible"
+    ],
+    "correct_index": 2,
+    "explanation": "Cohen's rule of thumb: 0.2 = Small, 0.5 = Medium, 0.8 = Large!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "June 2024 Concept",
+    "question": "Which measure of central tendency is LEAST affected by extreme outliers?",
+    "options": [
+      "Mean",
+      "Median",
+      "Range",
+      "Standard deviation"
+    ],
+    "correct_index": 1,
+    "explanation": "If Bill Gates walks into a room, the Mean salary explodes—the Median barely moves!"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "Dec 2022",
+    "question": "In classical conditioning, presenting the CS repeatedly without the US leads to:",
+    "options": [
+      "Acquisition",
+      "Generalization",
+      "Extinction",
+      "Spontaneous recovery"
+    ],
+    "correct_index": 2,
+    "explanation": "No food after the bell? Eventually the dog stops drooling -> Extinction!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "Dec 2023 Concept",
+    "question": "Which communication barrier occurs due to differences in language meaning or jargon?",
+    "options": [
+      "Physical barrier",
+      "Semantic barrier",
+      "Psychological barrier",
+      "Mechanical barrier"
+    ],
+    "correct_index": 1,
+    "explanation": "Semantic = meaning of words! Jargon causes semantic miscommunication."
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2024 Concept",
+    "question": "In ANOVA, the F-ratio is calculated as:",
+    "options": [
+      "MS_within / MS_between",
+      "MS_between / MS_within",
+      "SS_total / df",
+      "SD_between / SD_total"
+    ],
+    "correct_index": 1,
+    "explanation": "F = Signal / Noise = Variance BETWEEN groups divided by variance WITHIN groups!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "June 2023 Concept",
+    "question": "Which scale of measurement has a TRUE zero point?",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Interval",
+      "Ratio"
+    ],
+    "correct_index": 3,
+    "explanation": "Ratio has a real zero (height, reaction time = 0 ms means no time!). Celsius (interval) does not."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "June 2022",
+    "question": "Damage to Wernicke's area typically produces:",
+    "options": [
+      "Non-fluent, effortful speech",
+      "Fluent but meaningless speech",
+      "Complete blindness",
+      "Loss of motor balance"
+    ],
+    "correct_index": 1,
+    "explanation": "Broca = Broken speech (effortful). Wernicke = Word salad (fluent but makes no sense!)."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "Dec 2023 Concept",
+    "question": "Which international treaty specifically targets phasing out ozone-depleting substances (CFCs)?",
+    "options": [
+      "Kyoto Protocol",
+      "Montreal Protocol",
+      "Paris Agreement",
+      "Basel Convention"
+    ],
+    "correct_index": 1,
+    "explanation": "Montreal = Ozone layer! Kyoto/Paris = Greenhouse gases / climate change."
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2023 Concept",
+    "question": "Which test compares the means of the SAME group measured across 3+ time points?",
+    "options": [
+      "Independent t-test",
+      "One-way ANOVA",
+      "Repeated-measures ANOVA",
+      "Chi-square test"
+    ],
+    "correct_index": 2,
+    "explanation": "Same participants, 3+ time points (e.g., T0, T1, T2) -> Repeated-measures ANOVA!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "2025 Concept",
+    "question": "Which type of evaluation happens DURING instruction to give ongoing feedback?",
+    "options": [
+      "Summative",
+      "Formative",
+      "Norm-referenced",
+      "Placement"
+    ],
+    "correct_index": 1,
+    "explanation": "Formative = 'forming' learning as you go (quizzes). Summative = final exam 'sum' at the end!"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "Dec 2023",
+    "question": "The tendency to attribute others' behavior to personality while blaming our own on the situation is:",
+    "options": [
+      "Self-serving bias",
+      "Actor-observer bias",
+      "Confirmation bias",
+      "Hindsight bias"
+    ],
+    "correct_index": 1,
+    "explanation": "You're late = 'bad traffic'; they're late = 'lazy person' -> Actor-Observer bias!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "June 2024 Concept",
+    "question": "What is the binary equivalent of decimal number 13?",
+    "options": [
+      "1011",
+      "1101",
+      "1110",
+      "1001"
+    ],
+    "correct_index": 1,
+    "explanation": "8 + 4 + 0 + 1 = 13 -> 1101!"
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2022 Concept",
+    "question": "Which type of reliability is measured by Cronbach's alpha?",
+    "options": [
+      "Test-retest",
+      "Inter-rater",
+      "Internal consistency",
+      "Parallel forms"
+    ],
+    "correct_index": 2,
+    "explanation": "Cronbach's alpha checks whether all items on a questionnaire 'sing the same tune'."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "Dec 2022 Concept",
+    "question": "Which ancient Indian university was famous for Buddhist studies and located in present-day Bihar?",
+    "options": [
+      "Takshashila",
+      "Nalanda",
+      "Vallabhi",
+      "Ujjain"
+    ],
+    "correct_index": 1,
+    "explanation": "Nalanda (Bihar) had a massive 9-story library; Takshashila is in present-day Pakistan."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "June 2023",
+    "question": "Which neurotransmitter is most strongly linked to reward prediction error and Parkinson's disease?",
+    "options": [
+      "Serotonin",
+      "Dopamine",
+      "Acetylcholine",
+      "GABA"
+    ],
+    "correct_index": 1,
+    "explanation": "Dopamine drives reward/motivation (mesolimbic) AND smooth movement (nigrostriatal)!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "June 2023 Concept",
+    "question": "In research ethics, copying your own previously published work without citation is called:",
+    "options": [
+      "Fabrication",
+      "Self-plagiarism",
+      "Falsification",
+      "Redundant coding"
+    ],
+    "correct_index": 1,
+    "explanation": "Yes, you can even plagiarize yourself—reusing old published text without citing it is self-plagiarism!"
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2024 Concept",
+    "question": "Type II error (Beta) occurs when a researcher:",
+    "options": [
+      "Rejects a true H0",
+      "Fails to reject a false H0",
+      "Rejects a false H0",
+      "Uses a two-tailed test"
+    ],
+    "correct_index": 1,
+    "explanation": "Type I = False Alarm (convicting an innocent). Type II = Miss (letting a guilty effect walk free!)."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "Dec 2023 Concept",
+    "question": "Which statutory body oversees higher education accreditation and grading (A++, A+, etc.) in India?",
+    "options": [
+      "AICTE",
+      "NAAC",
+      "NCTE",
+      "ICMR"
+    ],
+    "correct_index": 1,
+    "explanation": "NAAC = National Assessment and Accreditation Council (gives university grades!)."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "Dec 2022",
+    "question": "According to Piaget, object permanence develops during which stage?",
+    "options": [
+      "Sensorimotor",
+      "Preoperational",
+      "Concrete operational",
+      "Formal operational"
+    ],
+    "correct_index": 0,
+    "explanation": "Peek-a-boo stops fooling babies in the Sensorimotor stage (0-2 yrs)!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "June 2024 Concept",
+    "question": "Which memory is volatile (loses data when power is turned off)?",
+    "options": [
+      "ROM",
+      "SSD",
+      "RAM",
+      "Hard Disk"
+    ],
+    "correct_index": 2,
+    "explanation": "RAM = your desk (cleared when you turn off the PC). ROM/SSD = filing cabinet!"
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2023 Concept",
+    "question": "In a normal distribution, roughly what % of scores fall within ±1 SD of the mean?",
+    "options": [
+      "50%",
+      "68%",
+      "95%",
+      "99.7%"
+    ],
+    "correct_index": 1,
+    "explanation": "Empirical rule: 68 - 95 - 99.7 for ±1, ±2, ±3 SD!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "2025 Concept",
+    "question": "In Indian logic (Nyaya), 'smoke on the hill implies fire' is an example of:",
+    "options": [
+      "Pratyaksha",
+      "Anumana",
+      "Upamana",
+      "Arthapatti"
+    ],
+    "correct_index": 1,
+    "explanation": "Anumana = inference! You see smoke, infer fire."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "June 2022",
+    "question": "The bystander effect is primarily explained by:",
+    "options": [
+      "Social facilitation",
+      "Diffusion of responsibility",
+      "Group polarization",
+      "Cognitive dissonance"
+    ],
+    "correct_index": 1,
+    "explanation": "More bystanders = 'someone else will help' -> Diffusion of responsibility!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "Dec 2023 Concept",
+    "question": "Which variable is deliberately manipulated by the researcher in an experiment?",
+    "options": [
+      "Dependent variable",
+      "Independent variable",
+      "Confounding variable",
+      "Criterion variable"
+    ],
+    "correct_index": 1,
+    "explanation": "IV = 'I vary' (the cause). DV = 'Data measured' (the effect)!"
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2022 Concept",
+    "question": "Which EEG frequency band (4–8 Hz) over frontal midline sites is strongly linked to cognitive control & memory?",
+    "options": [
+      "Delta",
+      "Theta",
+      "Alpha",
+      "Gamma"
+    ],
+    "correct_index": 1,
+    "explanation": "Mnemonic: Delta=Deep sleep, Theta=Thinking/memory (4-8 Hz), Alpha=Relaxed eyes closed (8-12 Hz)."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "June 2023 Concept",
+    "question": "Which of these is a synchronous online communication tool?",
+    "options": [
+      "Email",
+      "Discussion forum",
+      "Live video conference",
+      "Recorded lecture"
+    ],
+    "correct_index": 2,
+    "explanation": "Synchronous = SAME time (live Zoom/Meet). Asynchronous = Anytime (email/recordings)."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "Dec 2023",
+    "question": "In Beck's cognitive triad of depression, negative views are held about:",
+    "options": [
+      "Past, present, future",
+      "Self, world, future",
+      "Family, friends, work",
+      "Body, mind, spirit"
+    ],
+    "correct_index": 1,
+    "explanation": "Beck's Triad: 'I am worthless' (Self), 'Life is unfair' (World), 'It will never improve' (Future)."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "Dec 2022 Concept",
+    "question": "Which Indian policy introduced the 5+3+3+4 curricular structure?",
+    "options": [
+      "NPE 1968",
+      "NPE 1986",
+      "NEP 2020",
+      "NCF 2005"
+    ],
+    "correct_index": 2,
+    "explanation": "NEP 2020 replaced 10+2 with 5+3+3+4!"
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2024 Concept",
+    "question": "In factor analysis, what does an eigenvalue > 1.0 represent (Kaiser criterion)?",
+    "options": [
+      "Sample size rule",
+      "Retain factor explaining >1 variable's variance",
+      "Significant p-value",
+      "Zero multicollinearity"
+    ],
+    "correct_index": 1,
+    "explanation": "Kaiser rule: Keep a factor only if it pulls more weight than a single raw variable (eigenvalue > 1)!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "June 2024 Concept",
+    "question": "What does 'HTTP' stand for in web URLs?",
+    "options": [
+      "HyperText Transfer Protocol",
+      "High-level Text Transmission Process",
+      "Hyperlink Transfer Program",
+      "Host Text Tracking Protocol"
+    ],
+    "correct_index": 0,
+    "explanation": "HTTP = HyperText Transfer Protocol (add 'S' for Secure encrypted HTTPS!)."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "June 2023",
+    "question": "Which phenomenon explains why we remember incomplete tasks better than completed ones?",
+    "options": [
+      "Primacy effect",
+      "Zeigarnik effect",
+      "Stroop effect",
+      "Hawthorne effect"
+    ],
+    "correct_index": 1,
+    "explanation": "Cliffhangers stick in your brain! That's the Zeigarnik effect (unfinished business stays open)."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "Dec 2023 Concept",
+    "question": "Which type of research is aimed at solving an immediate, local classroom or workplace problem?",
+    "options": [
+      "Basic research",
+      "Action research",
+      "Historical research",
+      "Ex post facto research"
+    ],
+    "correct_index": 1,
+    "explanation": "Action research = Plan -> Act -> Observe -> Reflect (fix an immediate practical problem!)."
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2023 Concept",
+    "question": "Which statistical power level is conventionally considered the minimum standard in psychology?",
+    "options": [
+      "0.20",
+      "0.50",
+      "0.80",
+      "0.99"
+    ],
+    "correct_index": 2,
+    "explanation": "Standard G*Power default: alpha = 0.05, power (1 - beta) = 0.80 (80% chance to detect a real effect!)."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "2025 Concept",
+    "question": "In a classroom, noise from a construction site outside is an example of:",
+    "options": [
+      "Semantic noise",
+      "Physical noise",
+      "Physiological noise",
+      "Psychological noise"
+    ],
+    "correct_index": 1,
+    "explanation": "Loud construction = external Physical noise! Headache = Physiological; daydreaming = Psychological."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "Dec 2022",
+    "question": "Which attachment style in Ainsworth's Strange Situation shows distress on separation and is easily comforted on return?",
+    "options": [
+      "Secure",
+      "Avoidant",
+      "Ambivalent",
+      "Disorganized"
+    ],
+    "correct_index": 0,
+    "explanation": "Secure = misses mom when she leaves, calms right down when she's back (safe base!)."
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "June 2023 Concept",
+    "question": "Which SDG (Sustainable Development Goal) specifically focuses on 'Quality Education'?",
+    "options": [
+      "SDG 2",
+      "SDG 4",
+      "SDG 7",
+      "SDG 13"
+    ],
+    "correct_index": 1,
+    "explanation": "SDG 4 = Quality Education (remember '4' for schools/learning!)."
+  },
+  {
+    "exam": "GATE Psychology (XH-C5)",
+    "year": "GATE 2022 Concept",
+    "question": "In classical conditioning, the curve showing learning growth across paired trials is called:",
+    "options": [
+      "Forgetting curve",
+      "Acquisition curve",
+      "Extinction curve",
+      "Normal curve"
+    ],
+    "correct_index": 1,
+    "explanation": "Acquisition = gaining the association trial by trial until it plateaus!"
+  },
+  {
+    "exam": "UGC NET Paper 1",
+    "year": "Dec 2023 Concept",
+    "question": "Which logical term refers to the 'subject' of the conclusion in a categorical syllogism?",
+    "options": [
+      "Major term",
+      "Minor term",
+      "Middle term",
+      "Copula"
+    ],
+    "correct_index": 1,
+    "explanation": "Subject of conclusion = Minor term; Predicate of conclusion = Major term; Bridge in premises = Middle term!"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "When a target is defined by just one distinctive feature which is available on its feature map and it calls attention to itself is known as: -",
+    "options": [
+      "Binding effect",
+      "Pop-out effect",
+      "Conjunction effect",
+      "Orienting effect"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Pop-out effect"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "The tendency to believe that a task will take less time than it really will, is known as: -",
+    "options": [
+      "Magical thinking",
+      "Planning Fallacy",
+      "Optimistic Bias",
+      "Fundamental Attribution Error"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Planning Fallacy"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Persons inclined to be verbally aggressive have: -",
+    "options": [
+      "low threshold for Behaviour Activation system",
+      "low threshold for Flight–Fight system",
+      "high threshold for Behaviour Inhibition system",
+      "high threshold for Behaviour Activation system"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) low threshold for Behaviour Activation system"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Which theory determines poverty as a psychological problem of separated classes in society?",
+    "options": [
+      "Attribution theory",
+      "Depletable self–control theory",
+      "Distancing theory",
+      "Multiple factor theory of poverty"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Distancing theory"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "A person’s chronological Age is 20 years, and mental age is 16 years. What would be his IQ?",
+    "options": [
+      "120",
+      "100",
+      "80",
+      "110"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) 100"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Which of the following is correct for the Pheromones?",
+    "options": [
+      "Biochemicals found within the brain which effect a person’s behaviour",
+      "Biochemials which play an important role in transmitting information from neuron to neuron",
+      "Chemical messengers found in the Central Nervous System",
+      "Chemical substances emitted by the person into the environment affecting the behaviour"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Chemical substances emitted by the person into the environment affecting the behaviour"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "The person’s failure to respond to the second stimulus while continuing to respond to the first stimulus is because of: -",
+    "options": [
+      "Event Related Potential (ERP)",
+      "Psychological Refractory Period (PRP)",
+      "Priming effect",
+      "Excessive mental effort"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Psychological Refractory Period (PRP)"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Communication of the understanding of the ‘internal frame of reference’ to client by a therapist pertains to which type of counseling skills?",
+    "options": [
+      "Reflection",
+      "Focusing",
+      "Empathy",
+      "Social influencer"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Reflection"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Some people are able to draw an object, match similar objects and describe the component parts but they fail to recognize the objects that they had just seen or drawn. Which of the following describes this phenomena?",
+    "options": [
+      "Associative Agnosia",
+      "Apperceptive Agnosia",
+      "Visual Neglect",
+      "Form Agnosia"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Associative Agnosia"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Projective measures, particularly inkblot tests, index which of the following?",
+    "options": [
+      "Novelty context of creativity",
+      "Meaning context of creativity",
+      "Domain specific creativity",
+      "General creative potential"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Meaning context of creativity"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Who among the following proposed that different emotional stimuli induce different patterns of ANS activity and that these different patterns produce different emotional experiences?",
+    "options": [
+      "James–Lange",
+      "Cannon–Bard",
+      "Singer–Schachter",
+      "Plutchik"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) James–Lange"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Cattell proposed his theory of fluid and crystallized intelligences on the basis of which of the following?",
+    "options": [
+      "First order factors of abilities",
+      "Second order factors of abilities",
+      "Third order factors of abilities",
+      "Higher order factors of abilities"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Second order factors of abilities"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Who of the following emphasised nomothetic approach in personality research?",
+    "options": [
+      "Allport",
+      "Eysenk",
+      "Jung",
+      "Galton"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Eysenk"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "As per Socrates’ Greek Philosophy, Which of the following is NOT true about eudaemonia?",
+    "options": [
+      "It means living well or flourishing",
+      "It is more than merely attaining pleasure",
+      "Being virtuous is almost identical to eudaemonia",
+      "Being virtuous does not guarantee eudaemonia"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Being virtuous does not guarantee eudaemonia"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "In which phase of Enright’s model of psychological forgiveness, individual gains a cognitive understanding of the offender in a new light that brings a positive change in view about the offender, self and the relationship?",
+    "options": [
+      "Uncovering phase",
+      "Decision phase",
+      "Work phase",
+      "Deepening phase"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Work phase"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Pattern of familial transmission of intelligence from one generation to other is investigated in which of the following?",
+    "options": [
+      "Linkage analysis studies",
+      "Adoption studies",
+      "Association studies",
+      "Segregation analysis Studies"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Linkage analysis studies"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "In which schools of Indian thought about yoga, ‘Prakrti’ remains isolated as a principle of ultimate reality into self and is active only in the presence and service of ‘Purusa’?",
+    "options": [
+      "Integral yoga philosophy",
+      "Vedanta",
+      "Samkhya",
+      "Sahaj yoga"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Samkhya"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Which of the following nerves carry the sensory messages from skin, eyes and ears to Central Nervous System?",
+    "options": [
+      "Efferent",
+      "Afferent",
+      "Cranial",
+      "Peripheral"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Afferent"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Visuospatial sketch pad is a component of which of the following?",
+    "options": [
+      "Long-term memory",
+      "Short-term memory",
+      "Working memory",
+      "Sensory memory"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Working memory"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Qualities such as calmness, tolerance, sociability, love of comfort and easy goingness depict, which of the following?",
+    "options": [
+      "Viscertonia",
+      "Somatotonia",
+      "Cerebrotonia",
+      "Ectomorphia"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Viscertonia"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Multivariate Analysis of Variance (MANOVA) is best suited for making groupwise comparisons for several dependent variables. Which of the following are these?",
+    "options": [
+      "Uncorrelated",
+      "Moderately correlated",
+      "Very highly correlated",
+      "Either uncorrelated or have small negative correlations"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Moderately correlated"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Memory that is thought to contain knowledge, facts, information, ideas that can be recalled or described in words, pictures, or symbols is called: -",
+    "options": [
+      "Procedural memory",
+      "Episodic memory",
+      "Semantic memory",
+      "Declarative memory"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Declarative memory"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "It is possible to accept the world as it is, without experiencing dissatisfaction. This is related to which of the following in Buddhism?",
+    "options": [
+      "Right thought in eight–fold path",
+      "Right mindfulness in eight-fold path",
+      "Elimination of craving",
+      "Existence of satisfaction/dissatisfaction"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Elimination of craving"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Which one of the following is usually not considered an example of the evaluative dimension of the Osgood Semantic Differential?",
+    "options": [
+      "Clean –––––––––––– Dirty",
+      "Slow –––––––––––– Fast",
+      "Good –––––––––––– Bad",
+      "Kind –––––––––––– Cruel"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Slow –––––––––––– Fast"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "If a person’s distinctive social category makes him or her vulnerable to stereotyping, it is referred to as: -",
+    "options": [
+      "Token integration",
+      "Neosexism",
+      "Ingratiation",
+      "Token bias"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Token integration"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Integration of cognitive aspects of learning with the emotional aspects of experience and learning is known as:-",
+    "options": [
+      "Integrated approach to learning",
+      "Confluent education",
+      "Feeling class approach to education",
+      "Motivational approach to learning"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Confluent education"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "A Woman who learns that she has been deprived of promotion to a higher job in a company, may storm into her boss’s office and have temper tentrum. It exemplifies:",
+    "options": [
+      "Sublimation",
+      "Rationalization",
+      "Reaction Formation",
+      "Regression"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Regression"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Discovery and understanding of our own abilities brings happiness but also brings fear of new responsibilities and duties. It is called: -",
+    "options": [
+      "Fear of failure",
+      "Jonah complex",
+      "Motives conflict",
+      "Fear of success"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Jonah complex"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Vouyerstic and exhibitionistic disorders are included in which of the following in DSM-5?",
+    "options": [
+      "Sexual dysfunctions",
+      "Paraphillic disorders",
+      "Other conditions that focus on clinical attention",
+      "Disruptive impulse control and conduct disorders"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Paraphillic disorders"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Behavior is a direct result of behavioral intentions, this is explained by which of the following?",
+    "options": [
+      "Theory of reasoned action",
+      "Theory of social Impact",
+      "Equity theory",
+      "Correspondent inference theory"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Theory of reasoned action"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Which one of the following is considered as a culture-fair test?",
+    "options": [
+      "Bhatia’s Battery of Intelligence",
+      "Kaufman’s Intelligence Tests",
+      "Wechsler’s Adult Intelligence scale",
+      "Naglieri Nonverbal Ability Test"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Naglieri Nonverbal Ability Test"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Which of the following describes the enduring facilitation of synaptic transmission that occurs following activation of synapses by high intensity and high frequency stimulation of pre- synaptic neurons?",
+    "options": [
+      "Action potential",
+      "Absolute refractory period",
+      "Relative refractory period",
+      "Long term potentiation"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Long term potentiation"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Which of the following is involved in Type ‘a’ processes of thinking as described by Wertheimer?",
+    "options": [
+      "Grouping and reorganization",
+      "Assimilation and conditioning",
+      "Blind trial and error",
+      "Partially productive methods"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Grouping and reorganization"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "After being robbed by a boy recently the shopkeeper says “beware of teenagers in our community”. Which of the following explains his reactions?",
+    "options": [
+      "Algorithm",
+      "Availability Heuristic",
+      "Representative Heuristic",
+      "Gambler’s fallacy"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Representative Heuristic"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Young adults who return after leaving home for some period, to live in their middle aged parents home are known as:",
+    "options": [
+      "Sandwich children",
+      "Benevolent children",
+      "Boomerang children",
+      "Compliant children"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Boomerang children"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Item I was passed by 30 subjects in Low scoring group and by 56 subjects in High scoring group. What would be the discrimination index for item I?",
+    "options": [
+      "0.241",
+      "0.481",
+      "0.556",
+      "0.796"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) 0.481"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Which one of the following test can be used for evaluating statistical significance of the discrimination index?",
+    "options": [
+      "Chi-square test",
+      "t test",
+      "F test",
+      "Mann-Whitney U test"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Chi-square test"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "What is the expected Cronbach alpha for the Form A?",
+    "options": [
+      ".474",
+      ".899",
+      ".913",
+      ".947"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) .899"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "The above design can best be labelled as:",
+    "options": [
+      "Randomized 3 × 2 balanced factorial design",
+      "Randomized 3 × 2 balanced factorial design with a covariate",
+      "Randomized 3 × 2 unbalanced factorial design",
+      "Randomized block design"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Randomized 3 × 2 unbalanced factorial design"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "Which one of the following F ratio would be used to evaluate second hypothesis?",
+    "options": [
+      "F = MSA/MSE",
+      "F = MSB/MSE",
+      "F = MSA × B/MSE",
+      "F = MSA /(MSA × B + MSE)"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) F = MSA × B/MSE"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "The above data indicates:",
+    "options": [
+      "that the assumption of homogeneity of variance is satisfied",
+      "that the assumption of homogeneity of variance is not satisfied",
+      "the absence of information related to the assumption of homogeneity of variance",
+      "the formal test of homogeneity of variance needs to be carried out"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) that the assumption of homogeneity of variance is satisfied"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "The above results indicate that:",
+    "options": [
+      "the first hypothesis is verified",
+      "the first hypothesis is rejected",
+      "the first hypothesis is partially verified",
+      "the inadequate information for evaluating the first hypothesis"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) the first hypothesis is rejected"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 1 (2012-2022)",
+    "question": "The above findings indicate that the post-hoc comparisons are:",
+    "options": [
+      "Necessary for the effect of stress",
+      "Necessary for the effect of type of material",
+      "Necessary both for the effect of stress and type of material",
+      "Neither necessary for the effect of stress nor the type of material"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Neither necessary for the effect of stress nor the type of material"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Teplov while discussing the strong/weak nervous systems believed that the point of ·transmarginal inhibition' is the point belong which:",
+    "options": [
+      "The magnitude of response decreases as stimulus intensity decreases",
+      "The magnitude of response increases as stimulus intensity decreases",
+      "The magnitude of response increases irrespective of stimulus intensity decrease/increase",
+      "The magnitude of response decreases irrespective of stimulus intensity"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) The magnitude of response decreases as stimulus intensity decreases"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which one of the following branches of philosophy of science deals with the question of existence?",
+    "options": [
+      "Post-positivism",
+      "Structuralism",
+      "Ontology",
+      "Scientific realism"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Ontology"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which of the following is the correct explanation of \"An intolerance for weakness, a punitive attitude and submissive respect for their ingroup authorities as reflected in their agreement\"?",
+    "options": [
+      "Social Dominance Orientation",
+      "Ethnocentrism",
+      "Conformity",
+      "Inequality"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Ethnocentrism"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which neurotransmitter is helpful in synaptic plasticity?",
+    "options": [
+      "Acetylcholine",
+      "Glutamate",
+      "GABA",
+      "Dopamine"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Glutamate"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which of the following is an attitude measure that places a single adjective in the centre of an even number of numerical values?",
+    "options": [
+      "Edward scale",
+      "Thurst one scale",
+      "Stapel scale",
+      "Semantic differential scale"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Stapel scale"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which of the following is the correct response pattern for the semantic differential test to measure a trait 'active'?",
+    "options": [
+      "I am active: SA AN D SD",
+      "I am active: True/False",
+      "Choose one: Active -Trusting",
+      "Active ... Neutral...Passive"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Active ... Neutral...Passive"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "The Door in the Face Technique is based on which tactics of compliance?",
+    "options": [
+      "Tactics based on reciprocity",
+      "Tactics based on commitment or consistency",
+      "Tactics based on friendship or liking",
+      "Tactics based on scarcity"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Tactics based on reciprocity"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "What do you call the attention that is drawn automatically to a stimulus without the in tention of the participant?",
+    "options": [
+      "Divided attention",
+      "Shadowing",
+      "Endogenous attention",
+      "Exogenous attention"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Exogenous attention"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "A harsh father always restricts the curiosity motive of his son and the son develops a general hostility towards his superiors. Which of the following is correct about this?",
+    "options": [
+      "The father represses the curiosity",
+      "Such change is permanent",
+      "It is the most modifiable response",
+      "It is conditioned hostility"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) It is conditioned hostility"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "What do you call the neurological procedure involving the implantation of a medical device under the skin in the chest that sends electrical impulses to electrodes surgically placed in the specific location in the brain?",
+    "options": [
+      "Deep Brain Stimulation (DBS)",
+      "Repetitive Transmagnetic Stimulation (r TMS)",
+      "Electroconvulsive Therapy (ECT)",
+      "Vagus Nerve Stimulation (VNS)"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Deep Brain Stimulation (DBS)"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "In multiple approach-avoidance conflict, one has to choose between which of the following?",
+    "options": [
+      "Two goals possessing both negative and positive aspects",
+      "Mo re than two goals; each having both positive and negative aspects",
+      "Mo re than two goals; one having negative aspects and others having positive valences",
+      "Mo re than two goals; at least one having positive aspects while others may have"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Mo re than two goals; each having both positive and negative aspects"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "For an intelligence test in an educational setting, which of the following difficulty value shows maximum discrimination?",
+    "options": [
+      "0.8",
+      "0.6",
+      "0.5",
+      "0.3"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) 0.5"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Who among the following has laid emphasis on examining the relationship of culturally specific practices with development?",
+    "options": [
+      "Piaget",
+      "Fodor",
+      "Vygotsky",
+      "Kohlberg"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Vygotsky"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which one of the following terms denotes that there are qualities of experience that cannot be explained in terms of combinations of traditional kinds of sensations?",
+    "options": [
+      "Zeitgeist",
+      "Tropism",
+      "Gestalt Qualitaten",
+      "Conarium"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Gestalt Qualitaten"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "What does 'Absolute Poverty' mean? To get free NTA NET study materials send\"JOIN \" Via WhatsApp 9339100300 www.aifer.in 42",
+    "options": [
+      "Poverty in terms of absolute number of people",
+      "Poverty in terms of prevailing price level",
+      "Poverty in terms of absolute level of unemployment",
+      "Basic minimum calorie requirement"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Basic minimum calorie requirement"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which approach focussed on the nature of a task and its influence on a person's ability in solving problems?",
+    "options": [
+      "Association is tap proach",
+      "Information processing approach",
+      "Gestalt approach",
+      "Behaviourist approach"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Gestalt approach"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "In depth percept ion, what kind of images are used?",
+    "options": [
+      "Uni-dimensional image",
+      "Two-dimensional images",
+      "Three -dimensional images",
+      "Four-dimensional images"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Three -dimensional images"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Who believed that meaning in life can be uncovered by creative, experiential and attitudinal values?",
+    "options": [
+      "Rollo May",
+      "Victor Frankl",
+      "Friedrick Nietzsche",
+      "Jean Paul Sartre"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Victor Frankl"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Testing the scientific hypothesis is impossible due to the need of auxiliary assumptions. What is this associated with?",
+    "options": [
+      "Occam's razor",
+      "Logical empiricism",
+      "Duhem- Quine thesis",
+      "lncommensurability"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Duhem- Quine thesis"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "In the famous experiment by Schacter and Singer involving epinephrine, what was found to govern the emotions?",
+    "options": [
+      "Perceptual cues only",
+      "Social appraisal only",
+      "Both cognitive appraisal and physiological arousal",
+      "Both cognitive and social appraisal"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Both cognitive appraisal and physiological arousal"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which one of the following is considered as correct for Poverty Gap?",
+    "options": [
+      "Gap between Rich and Poor",
+      "Gap between developed and developing nations",
+      "Difference between poverty line and actual income level of all those living below that line",
+      "Gap in the infrastructure facilities between developed nations"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Difference between poverty line and actual income level of all those living below that line"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Jensen put forward the 'Regression· argument to account for which of the following?",
+    "options": [
+      "To understand inter-generation changes in intelligence",
+      "To understand intra-generation changes in intelligence",
+      "To understand group differences in intelligence",
+      "To understand the role of genetics in intelligence"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) To understand group differences in intelligence"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Who among the following is credited with proposing the investment theory of creativity?",
+    "options": [
+      "Gatzels and Jackson",
+      "Kaufman",
+      "Wallach and Kogan",
+      "Sternberg"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Sternberg"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which technique of studying the brain involves injecting the patient with radioactive glucose?",
+    "options": [
+      "EEG",
+      "MRI",
+      "PET",
+      "CT"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) PET"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which one of the following models proposes that there are three major functional units of the brain : focussing on sustaining attention; receiving and storing information and planning and self-monitoring?",
+    "options": [
+      "PASS model",
+      "Kar and Parrila's model",
+      "Atkinson and Shiffrin model",
+      "Hunt's model"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) PASS model"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Making decisions by the use of mental short cuts that focus on one aspect of a problem, while ignoring others refers to which one of the following?",
+    "options": [
+      "Framing",
+      "Belief perseverance",
+      "Heuristics",
+      "Mental set"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Heuristics"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "In Bronfenbrenner's model, which one of the following systems is independent of cultural bias?",
+    "options": [
+      "Micro system",
+      "Meso system",
+      "Exo system",
+      "Macro system"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Macro system"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Antiduretichormone (ADH) is released by which of the following?",
+    "options": [
+      "Adrenal cortex",
+      "Adrenal medulla",
+      "Anterior pituitary",
+      "Posterior pituitary"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Posterior pituitary"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Vaibhasika and Sautrantikaare associated with which of the following?",
+    "options": [
+      "Theravada",
+      "Cetasikas",
+      "Madhyamikavada",
+      "Sarvastivadin"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Sarvastivadin"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "According to Lazarus, what comes between the stimulus and emotional response to that stimulus to mediate?",
+    "options": [
+      "Physiological reactions",
+      "Labeling",
+      "Social and situational cues",
+      "Cognitive appraisal"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Cognitive appraisal"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Total cholesterol is determined by adding which of the following values?",
+    "options": [
+      "HDL + LDL",
+      "HDL + LDL + 30% OF VLDL",
+      "HDL + LDL + 10% of VLDL",
+      "HDL + LDL + 20% of Triglycerides"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) HDL + LDL + 20% of Triglycerides"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Who among the following conducted one of the most famous and controversial experiments in the area of obedience?",
+    "options": [
+      "Sherif",
+      "Asch",
+      "Milgram",
+      "Cialdini"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Milgram"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which of the following principle is violated when a psychologist intentionally mis represents his research results?",
+    "options": [
+      "Beneficence",
+      "Fidelity and responsibility",
+      "Integrity",
+      "Confidentiality"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Integrity"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which one of the following attitude scaling methods is especially unsuitable for scaling a large number of attitude statements?",
+    "options": [
+      "Paired comparison",
+      "Equal appearing intervals",
+      "Summated ratings",
+      "Successive intervals"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Paired comparison"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which of the following is df for F for the entire model?",
+    "options": [
+      "4 ;195",
+      "4 ;199",
+      "4 ;195",
+      "3 ;199"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) 4 ;195"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which of the following is the reason for insignificance of IT-B?",
+    "options": [
+      "Heteroscedasticity",
+      "Poor predictive power",
+      "Small sample size",
+      "Multicolinearity"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Multicolinearity"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "In the above example, what percentage of the variance would be explained by the first unrotated factor?",
+    "options": [
+      "9.9",
+      "39.6",
+      "65.6",
+      "72.0"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) 39.6"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Using the Kaiser-Guttman criterion, how many factors would be retained in the above study?",
+    "options": [
+      "4",
+      "8",
+      "2",
+      "3 (Dropped)"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) 3 (Dropped)"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "The Bartlett's test results in the above study suggested that",
+    "options": [
+      "Population correlation matrix is not an identity matrix",
+      "Population correlation matrix is an identity matrix",
+      "Sample correlation matrix is not an identity matrix",
+      "Sample correlation matrix is an identity matrix"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Population correlation matrix is not an identity matrix"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 2 (2012-2022)",
+    "question": "Which of the following is correct in case of three items having cross-loading?",
+    "options": [
+      "They have excellent validity",
+      "They are conceptually sound items",
+      "The scale has poor reliability",
+      "They should not be retained in the final scale"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) They should not be retained in the final scale"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Which of the following explains the Threshold Hypothesis regarding Intelligence – Creativity relationship ? There is a positive correlation between Intelligence and Creativity. Code :",
+    "options": [
+      "(a), (b), (c) are correct; (d) is incorrect.",
+      "(b), (c) and (d) are correct; (a) is incorrect.",
+      "(a) and (b) are correct; (c) and (d) are incorrect.",
+      "(c) and (d) are correct; (a) and (b) are incorrect."
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) (b), (c) and (d) are correct; (a) is incorrect."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Observation learning involves following processes. Arrange them in the correct sequence : (a) Attentional processes (b) Retention processes (c) Production processes (d) Motivational processes Code :",
+    "options": [
+      "(a) → (b) → (c) → (d)",
+      "(a) → (d) → (b) → (c)",
+      "(d) → (a) → (b) → (c)",
+      "(a) → (b) → (d) → (c)"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) (a) → (b) → (c) → (d)"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Whether we can be affected by stimuli that remain outside our conscious awareness has been examined by researches using a technique called :",
+    "options": [
+      "Cuing",
+      "Visualization",
+      "Imagery",
+      "Priming"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Priming"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Read the following statements and describe which are correct : Code :",
+    "options": [
+      "(a), (b) and (c) are correct ; (d) is not correct.",
+      "(b), (c) and (d) are correct ; (a) is not correct.",
+      "(a), (b) and (d) are correct ; (c) is not correct.",
+      "(a), (c) and (d) are correct ; and (b) is not correct."
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) (a), (b) and (d) are correct ; (c) is not correct."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "During which stage most of the creative thinking occurs ?",
+    "options": [
+      "Preparation",
+      "Incubation",
+      "Illumination",
+      "Evaluation"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Incubation"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Explanation of the moon illusion given by __________ is, “The horizon seems more distant than the night sky.”",
+    "options": [
+      "Perceptual learning hypothesis",
+      "Expectancy hypothesis",
+      "Apparent – distance hypothesis",
+      "Frame of reference hypothesis"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Apparent – distance hypothesis"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "In a multiple regression analysis, the three predictors explained 49 percent variance in the criterion variable. What would be the value of multiple correlation ?",
+    "options": [
+      "0.30",
+      "0.49",
+      "0.51",
+      "0.70"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) 0.70"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "During autobiographical recall, we often reveal a __________, as a consequence, our memory of the past may be __________.",
+    "options": [
+      "inconsistency bias; distorted",
+      "consistency bias; distorted",
+      "inconsistency bias; enhanced",
+      "consistency bias; enhanced"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) consistency bias; distorted"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "The percepts are based on : (a) What we sense (b) What we know (c) What we infer (d) What we conform Code :",
+    "options": [
+      "(a) and (b) only",
+      "(b) and (c) only",
+      "(a), (b) and (c) only",
+      "(a), (b) and (d) only"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) (a), (b) and (c) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "In this experiment, reaction time can be labelled as : (a) Continuous variable (b) Dependent variable (c) Stimulus variable (d) Behavioural variable . Code :",
+    "options": [
+      "(a) only",
+      "(a) and (b) only",
+      "(a), (b) and (c) only",
+      "(a), (b) and (d) only"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) (a), (b) and (d) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Which of the following concept/s is/are not found in Freudian Psychoanalysis ? (a) Unconscious motivation (b) Collective unconscious (c) Striving for superiority (d) Instincts Code :",
+    "options": [
+      "(a) and (b) only",
+      "(b) and (c) only",
+      "(c) and (d) only",
+      "(a), (b) and (d) only"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) (b) and (c) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Which method is used for memorising a poem ?",
+    "options": [
+      "Massed practice",
+      "Distributed practice",
+      "Serial memorising",
+      "Syntactic memorising"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Distributed practice"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Which of the following are predictors of good prognosis in Schizophrenia. (a) Positive symptoms (b) Late onset (c) Acute onset (d) No precipitating factors Code :",
+    "options": [
+      "(a), (b) and (c) are correct ; (d) is incorrect",
+      "(b), (c) and (d) are correct ; (a) is incorrect",
+      "(c), (d) and (b) are correct ; (a) is incorrect",
+      "(a), (c) and (d) are correct ; (b) is incorrect"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) (a), (c) and (d) are correct ; (b) is incorrect"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Which of the following is the characteristic of Mastery-Oriented Students ?",
+    "options": [
+      "They see ability as improvable.",
+      "They feel competent when they succeed.",
+      "They feel worthless when they fail.",
+      "They set unrealistically high goals."
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) They see ability as improvable."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Which of the following issues are addressed in the field of Personality Psychology : Code :",
+    "options": [
+      "(a) and (b) Only",
+      "(b) and (c) Only",
+      "(a), (b) and (c) Only",
+      "(b), (c) and (d) Only"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) (a), (b) and (c) Only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Which of the following sequences describes the Cranial Nerves in ascending order ?",
+    "options": [
+      "Optic → Trochlear → Abducens → Auditory – Vestibular → Vagus",
+      "Trochlear → Optic → Auditory – Vestibular → Abducens → Vagus",
+      "Optic → Abducens → Trochlear → Vagus → Auditory – Vestibular",
+      "Abducens → Trochlear → Optic → Auditory – Vestibular → Vagus"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Optic → Trochlear → Abducens → Auditory – Vestibular → Vagus"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Many psychologists played pivotal role in the emergence of the field of Social Psychology. Arrange them in correct chronological sequence.",
+    "options": [
+      "F. Allport; William McDougall; Kurt Lewin; Muzafer Sherif.",
+      "Kurt Lewin; William McDougall; Muzafer Sherif; F. Allport.",
+      "William McDougall; F. Allport; Kurt Lewin; Muzafer Sherif.",
+      "F. Allport; William McDougall; Muzafer Sherif; Kurt Lewin."
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) William McDougall; F. Allport; Kurt Lewin; Muzafer Sherif."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "In a single factor repeated measures design, the F-ratio, evaluating the effect of independent variable (treatment) is evaluated as :",
+    "options": [
+      "MStreatment/MSsubjects",
+      "MStreatment/MStreatment×subjects",
+      "MStreatment/(MSsubjects)+(MStreatment×subjects)",
+      "MStreatment/MStotal"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) MStreatment/MStreatment×subjects"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Decentration and reversible thought processes are the characteristics of which of the following stage ?",
+    "options": [
+      "Sensory – Motor",
+      "Pre – Operational",
+      "Concrete – Operational",
+      "Formal Operations"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Concrete – Operational"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Signal detection theory identifies two distinct processes in sensory detection : (a) sensory process (b) decision process (c) motivational process (d) response bias Code :",
+    "options": [
+      "(a) and (b) only",
+      "(c) and (d) only",
+      "(a) and (c) only",
+      "(a) and (d) only"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) (a) and (b) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "The Wechsler type deviation IQ of 115 corresponds to which value of percentile rank ?",
+    "options": [
+      "68",
+      "84",
+      "90",
+      "9"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) 84"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Spatial processing of location relies on : (a) Dorsal pathway (b) Inferior temporal cortex (c) Subcortical pathway (d) Ventral pathway To get free NTA NET study materials send\"JOIN \" Via WhatsApp 9339100300 www.aifer.in 197 Code :",
+    "options": [
+      "(a) only",
+      "(d) only",
+      "(b) and (c) only",
+      "(a) and (d) only"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) (a) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "In selection process, Guilford – Zimmerman Test assesses :",
+    "options": [
+      "Mathematical and Verbal skills.",
+      "Mental and Personal profile.",
+      "Extent of temperamental adaptability.",
+      "Analytical and Verbal Skills."
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Extent of temperamental adaptability."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Guilford (1981) in his modified SOI model mentioned hierarchical structure of intellectual abilities reporting that there are __________ first order factors ; __________ second order factors; and __________ third order factors.",
+    "options": [
+      "150 ; 85 ; 20",
+      "120 ; 80 ; 20",
+      "150 ; 85 ; 16",
+      "180 ; 75 ; 18"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) 150 ; 85 ; 16"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 5 (2012-2022)",
+    "question": "Which method/s of rotation has/have most probably been used in the present study ? (a) Oblimin (b) Promax (c) Quartimax (d) Varimax Code :",
+    "options": [
+      "There are only nine first-order factors.",
+      "The interfactor correlations are zero.",
+      "The factors obtained by common-factor model are not subjected to second-order factor analysis.",
+      "Unrotated factors are more suitable for second-order factor analysis."
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) The factors obtained by common-factor model are not subjected to second-order factor analysis."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 6 (2012-2022)",
+    "question": "Allport defined personality as :",
+    "options": [
+      "Response style",
+      "Social stimulus value",
+      "Intervening variable",
+      "Thinking style"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Intervening variable"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 6 (2012-2022)",
+    "question": "Below given are some concepts. Indicate which is the correct sequence in terms of levels of increasing abstraction ? Concepts are : (a) Negation concept (b) Alternative denial concept ` (c) Disjunction concept Code :",
+    "options": [
+      "(a), (b), (c)",
+      "(a), (c), (b)",
+      "(b), (a), (c)",
+      "(c), (b), (a)"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) (a), (b), (c)"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 6 (2012-2022)",
+    "question": "Binocular cues depend on : (a) Combination of the images in the left and right retinas (b) The way two eyes work together (c) Image in either right or left eye (d) Difference between the images in the two eyes Code :",
+    "options": [
+      "(a), (b) and (d) only",
+      "(a), (c) and (d) only",
+      "(c), (a) and (b) only",
+      "(b), (c) and (d) only"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) (a), (b) and (d) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 6 (2012-2022)",
+    "question": "The correct order of the stages of Master’s and Johnson’s sexual response cycle is :",
+    "options": [
+      "plateau, excitement, orgasm, resolution",
+      "excitement, plateau, orgasm, resolution",
+      "excitement, orgasm, plateau, resolution",
+      "excitement, plateau, orgasm, refractory"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) excitement, plateau, orgasm, resolution"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 6 (2012-2022)",
+    "question": "Where is Broca’s area located ?",
+    "options": [
+      "Frontal Lobe",
+      "Occipital Lobe",
+      "Parietal Lobe",
+      "Temporal Lobe"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Frontal Lobe"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 6 (2012-2022)",
+    "question": "The frequency with which an operant response occurs before it is systematically reinforced, is called :",
+    "options": [
+      "Rate of responding",
+      "Operant level",
+      "Orienting reflex",
+      "Autoclitic behaviour"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Operant level"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 6 (2012-2022)",
+    "question": "Afferent and Efferent nerves are found in which of the following ?",
+    "options": [
+      "Sympathetic Nervous System",
+      "Para - Sympathetic Nervous System",
+      "Somatic Nervous System",
+      "Central Nervous System"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Somatic Nervous System"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 6 (2012-2022)",
+    "question": "The most commonly overlooked and obvious reason for forgetting is :",
+    "options": [
+      "Encoding specificity",
+      "Encoding failure",
+      "Lack of sleep",
+      "Faulty eating habits"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Encoding failure"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 6 (2012-2022)",
+    "question": "Which of the following sequence is correctly arranged ?",
+    "options": [
+      "Incoming information → Rehearsal buffer → Selective attention",
+      "Rehearsal Buffer → Selective attention → Incoming information",
+      "Selective attention → Rehearsal Buffer → Incoming information",
+      "Incoming information → Selective attention → Rehearsal buffer"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Incoming information → Selective attention → Rehearsal buffer"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 6 (2012-2022)",
+    "question": "A researcher wants to scale nine attitude items by the method of paired comparison. What would be the number of pairs of the attitude items ?",
+    "options": [
+      "81",
+      "72",
+      "36",
+      "9"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) 36"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 6 (2012-2022)",
+    "question": "Which of the following can cause errors in reasoning ? (a) Premise phrasing manner (b) Foreclosure effects (c) Confirmation bias Code :",
+    "options": [
+      "(a) and (b)",
+      "(a) and (c)",
+      "(b) and (c)",
+      "(a), (b) and (c)"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) (a), (b) and (c)"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 6 (2012-2022)",
+    "question": "Which one of the following conclusions can be drawn on the basis of the above study ?",
+    "options": [
+      "The researcher’s hypothesis has been verified.",
+      "The researcher’s hypothesis has been rejected.",
+      "The researcher’s hypothesis has been partially accepted.",
+      "Inadequate data to evaluate the hypothesis."
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Inadequate data to evaluate the hypothesis."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "According to Bandura, which of the following is the correct sequence of processes involved in observation learning ?",
+    "options": [
+      "Attention → Retention → Cognitive Rehearsal → Corrective Action",
+      "Attention → Cognitive Rehearsal → Corrective Action → Retention",
+      "Attention → Corrective Action → Cognitive Rehearsal → Retention",
+      "Corrective Action → Attention → Cognitive Rehearsal → Retention"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Attention → Retention → Cognitive Rehearsal → Corrective Action"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "Identity status of individuals who are exploring alternatives in an effort to find values and goals to guide their life is called :",
+    "options": [
+      "Identity Diffusion",
+      "Identity Foreclosure",
+      "Moratorium",
+      "Identity Confusion"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Moratorium"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "Sex chromosome anomaly (XXY) results into the development of :",
+    "options": [
+      "Klinefelter’s Syndrome",
+      "Down Syndrome",
+      "Turner’s Syndrome",
+      "Phenylketonuria"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Klinefelter’s Syndrome"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "Which of the following is associated with memory for emotionally charged events ? (a) Thalamus (b) Hypothalamus (c) Amygdala (d) Temporal lobe Code :",
+    "options": [
+      "(a) and (b) only",
+      "(c) only",
+      "(b) and (d) only",
+      "(d) only"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) (c) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "“Development is the result of Individual’s active participation in the development process in interaction with important environmental influences”. This is the assumption of which of the following approaches ?",
+    "options": [
+      "Maturational/Biological",
+      "Psychodynamic",
+      "Behavioural",
+      "Cognitive"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Cognitive"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "A person, who reports that he oftenly feels above his physical body. It is an example of :",
+    "options": [
+      "(a) and (b) only",
+      "(c) and (d) only",
+      "(a), (b) and (c) only",
+      "(b), (c) and (d) only"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) (c) and (d) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "Which of the following is the evidence that REM sleep specifically enhances consolidation ? (a) REM increases after learning (b) REM deprivation interferes with learning (c) Performance improves following REM sleep Code :",
+    "options": [
+      "(a) and (b) only",
+      "(a) and (c) only",
+      "(b) and (c) only",
+      "(a), (b) and (c)"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) (a), (b) and (c)"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "When students study and practice hard with interest and enjoyment, it is called :",
+    "options": [
+      "Emotional engagement",
+      "Cognitive engagement",
+      "Behavioral engagement",
+      "Healthy adjustment"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Emotional engagement"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "If the teacher presents the extrinsic motivator in a controlled way, then",
+    "options": [
+      "It will enhance competence of students",
+      "It will interfere with autonomy of students",
+      "It will enhance their overall learning",
+      "It will enhance the autonomy of students"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) It will interfere with autonomy of students"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "A patient in Mental Hospital somehow procured a needle and thread, and while sleeping, she tried to stitch her lips together, so that someone does not pour poison in her mouth when asleep. Most probably she suffers from :",
+    "options": [
+      "Bipolar Disorder",
+      "Hebephrenic Schizophrenia",
+      "Delusional Disorder",
+      "Borderline Personality Disorder"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Delusional Disorder"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "Fill in the blank by selecting appropriate alternative. Harlow’s classic studies with baby monkeys and wire or cloth artificial mothers have demonstrated the importance of _________ in the early development.",
+    "options": [
+      "Regular feeding",
+      "Classical conditioning",
+      "Freedom to explore",
+      "Physical contact"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Physical contact"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "A person with Schizophrenia was found to repeat whatever words the psychiatric social worker was speaking. This behaviour can be labelled as :",
+    "options": [
+      "Echopraxia",
+      "Neologism",
+      "Word Salading",
+      "Echolalia"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Echolalia"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "In which parts of brain the feeling of hunger and full are felt ?",
+    "options": [
+      "Hypothalamus ; Cerebral Cortex",
+      "Lateral hypothalamus ; Ventromedial hypothalamus",
+      "Lateral hypothalamus; Cerebral Cortex",
+      "Cerebral Cortex ; Ventromedial hypothalamus"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Lateral hypothalamus ; Ventromedial hypothalamus"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "Which part of Central Nervous System controls much of the Endocrine System by regulating the Pituitary Gland ?",
+    "options": [
+      "Amygdala",
+      "Hypothalamus",
+      "Hippocampus",
+      "Medulla"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Hypothalamus"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "Cognitive structures that represent an organised collection of knowledge about people, events and concepts are called :",
+    "options": [
+      "Images",
+      "Schemas",
+      "Social influence",
+      "Disposition"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Schemas"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "Which is not the part of Equity Theory ?",
+    "options": [
+      "Over payment",
+      "Under payment",
+      "Linear payment",
+      "Equitable payment"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Linear payment"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "How many ‘three way interactions’ can be studied in a 4×3×3 factorial design ?",
+    "options": [
+      "1 only",
+      "4 only",
+      "12 only",
+      "3 only"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) 1 only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "In ‘Signal Detection Theory’, which of the following determinants are assumed ? (a) Observer’s sensitivity (b) Sensory threshold (c) Response bias (d) Decision bias Code :",
+    "options": [
+      "(a) only",
+      "(a) and (c) only",
+      "(a), (c) and (d) only",
+      "(b) and (c) only"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) (a) and (c) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "Which of the following concept, according to which each mental event has a unique time of ascendency, the plan for which is contained in the organism’s gene ?",
+    "options": [
+      "Epigenesis",
+      "Maturation",
+      "Genotype",
+      "Phenotype"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Epigenesis"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "Because of the lightning speed, computers can retrieve and manipulate stored data faster than people, but the human brain beats the computer hands down when it comes to :",
+    "options": [
+      "Using heuristics",
+      "Following algorithms",
+      "Serial processing",
+      "Simultaneous processing"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Simultaneous processing"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "Which one of the following method of factor extraction has been, most likely, employed in the above study ?",
+    "options": [
+      "Maximum likelihood",
+      "Unweighted least square",
+      "Principal components method",
+      "Principal axis method"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Principal components method"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "What percent of variance would be condensed by the second unrotated factor in the above study ?",
+    "options": [
+      "18 percent",
+      "Less than 18 percent",
+      "More than 18 percent",
+      "Inadequate data"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Less than 18 percent"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 7 (2012-2022)",
+    "question": "What percentage of total variance will be explained by the 15 factors after rotation ?",
+    "options": [
+      "Less than 72 percent",
+      "72 percent",
+      "More than 72 percent",
+      "Inadequate data"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) 72 percent"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "Which among the following are the products in Guilford’s structure of intellect model ? (a) Systems (b) Transformation (c) Reasoning (d) Interpretation Codes :",
+    "options": [
+      "(a) and (b) only",
+      "(a), (b) and (c) only",
+      "(a), (b) and (d) only",
+      "(a), (b), (c) and (d)"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) (a) and (b) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "According to Jung, which of the following is the deepest and darkest part of collective unconscious and contains all of the animal instincts",
+    "options": [
+      "Anima",
+      "Animu s",
+      "Shadow",
+      "Person"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Shadow"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "Length and Intensity of Lightwave play an important role in",
+    "options": [
+      "Perception of colour and brightness",
+      "Perception of colour and illumination",
+      "Perception of constancy and brightness",
+      "Perception of brightness and illumination"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Perception of colour and brightness"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "In Pavolian conditioning paradigm the strongest and most rapid conditioning occurs in",
+    "options": [
+      "Simultaneous conditioning",
+      "Trace conditioning",
+      "Short-delay conditioning",
+      "Long-delay conditioning"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Short-delay conditioning"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "Utilitarianism provided the description of of thought and behaviour.",
+    "options": [
+      "what",
+      "when",
+      "why",
+      "how"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) why"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "Meaningfulness of verbal material can be indexed in terms of",
+    "options": [
+      "Associative Reaction Time",
+      "Associative Value",
+      "Single Response Free Association",
+      "Single Response Controlled Association"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Associative Value"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "Facial Feedback Hypothesis supports",
+    "options": [
+      "Canon-Bard Theory of Emotion",
+      "James-Lange Theory of Emotion",
+      "Two-Factor Theory of Emotion",
+      "Opponent Process Theory of Emotion"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) James-Lange Theory of Emotion"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "Chronometric measurement of intelligence involves the use of which of the following :",
+    "options": [
+      "Reaction time apparatus",
+      "Flicker-Fusion apparatus",
+      "ECG Bio-feedback apparatus",
+      "EMG Bio-feedback apparatus"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Reaction time apparatus"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "The tendency for parallel lines to appear to converge on each other is termed as",
+    "options": [
+      "Motion parallax",
+      "Ponzo illusion",
+      "Linear perspective",
+      "Aerial"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Linear perspective"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "Which of the following are not nuclei of Thalamus ? (a) Internal Lamina (b) Anterior Nucleus (c) Ventromedial Nucleus (d) Paraventricular Nucleus Codes :",
+    "options": [
+      "(a) and (b) only",
+      "(b) and (c) only",
+      "(c) and (d) only",
+      "(a) and (c) only"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) (c) and (d) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "Short-term memory holds information for (a) 50 seconds (b) 30 seconds or less (c) more than 60 seconds (d) between 50 and 60 seconds Codes :",
+    "options": [
+      "(c) only",
+      "(a) only",
+      "(b) only",
+      "(a) and (d)"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) (b) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "In problem solving if you follow rules that reduce the number of operations or allow you to take short cuts, you are using :",
+    "options": [
+      "Algorithm",
+      "Heuristic",
+      "Strategy",
+      "Skill"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Heuristic"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "Anticipation Method can be used in (a) Free Recall To get free NTA NET study materials send\"JOIN \" Via WhatsApp 9339100300 www.aifer.in 253 (b) Serial Learning (c) Verbal Discrimination (d) Paired Associates Learning Codes :",
+    "options": [
+      "(a), (b) and (c) only",
+      "(b), (c) and (d) only",
+      "(a) and (b) only",
+      "(b) and (d) only"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) (b) and (d) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "Gestalt Psychologist Max Wertheimer attempted to train children to think in a logical and systematic way where he used several figures such as (a) Squares and rectangles (b) Parallelogram (c) Triangles (d) Circles Codes :",
+    "options": [
+      "(a) & (b) only",
+      "(b) and (c) only",
+      "(c) and (d) only",
+      "(a), (b) and (c) only"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) (a), (b) and (c) only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "Which of the following sequence describes the energy mobilization in body ?",
+    "options": [
+      "Fasting phase ® Absorptive phase ® Cephalic phase",
+      "Cephalic phase ® Absorptive phase ® Fasting phase",
+      "Absorptive phase ® Fasting phase ® Cephalic phase",
+      "Fasting phase ® Cephalic phase ® Absorptive phase"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Cephalic phase ® Absorptive phase ® Fasting phase"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "In Guilford’s struct of Intellect Model, obtained abilities have been named in which of the following sequence :",
+    "options": [
+      "Operations, contents, products",
+      "Operations; products; contents",
+      "Contents; operations; products",
+      "Products; contents; operations"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Operations, contents, products"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "Information in short-term memory enters long-term storage through",
+    "options": [
+      "selective attention",
+      "elaborate rehearsal",
+      "learning",
+      "information-processing"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) elaborate rehearsal"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "Which one of the following test of statistical significance can be employed in the above study to evaluate whether the item significantly discriminates between the Low scoring and High scoring groups ?",
+    "options": [
+      "Chi-square",
+      "Point-biserial correlation",
+      "t test",
+      "Biserial correlation"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Chi-square"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "For the above test, what is the expected percentile rank for the T score of To get free NTA NET study materials send\"JOIN \" Via WhatsApp 9339100300 www.aifer.in 258 120 ?",
+    "options": [
+      "60",
+      "6 8",
+      "75",
+      "8"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) 8"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "For the above test, a T score of 80 would correspond to the deviation IQ of",
+    "options": [
+      "68",
+      "80",
+      "85",
+      "115"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) 85"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 8 (2012-2022)",
+    "question": "In the above study, which type of correlations can be employed to carry out the factor analysis of the test items ?",
+    "options": [
+      "Biserial correlations",
+      "Phi coefficients",
+      "Point biserial correlations",
+      "Rank order correlations"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Phi coefficients"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Which of the following are lesion techniques ? a. Aspiration Lesions b. Radioactive frequency lesions c. Cryogenic Blockade d. Bregma Codes :",
+    "options": [
+      "a, b and d only",
+      "b, c and d only",
+      "a, b and c only",
+      "a, b, c and d"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) a, b and c only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Besides psychology which Behavioural Science contributed in the development of a. Sociology b. Anthropology c. Political Science d. Social work Codes :",
+    "options": [
+      "a & b only",
+      "a, b & d only",
+      "b, c & d only",
+      "a, b & c only"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) a, b & c only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Which of the following is not a positive symptom of schizophrenia ? a. Disorganized speech b. Bizarre behaviour c. Flat affect d. Hallucinations Codes :",
+    "options": [
+      "d only",
+      "a and b",
+      "c only",
+      "a and d"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) c only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "A study shows that children from poor families drew large circles to represent a coin than the children from rich families. This is an example of",
+    "options": [
+      "Perceptual constancy",
+      "Perceptual distortion",
+      "Perceptual set",
+      "Perceptual adaptation"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Perceptual set"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "People often cannot remember where they heard what they heard. Sometimes people think they saw things they did not see or heard things they did not hear. This is the case",
+    "options": [
+      "Bias",
+      "Misattribution",
+      "Suggestibility",
+      "Blocking"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Misattribution"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Memory retrieval is (a) Reconstructive (b) Constructive Codes :",
+    "options": [
+      "(a) only",
+      "(b) only",
+      "(a) and (b)",
+      "(c) and (d)"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) (a) and (b)"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Analogical reasoning consists of the following processes : a. Retrieval b. Mapping c. Evaluation d. Abstraction e. Predictions Codes :",
+    "options": [
+      "a, b and d only",
+      "a, c and d only",
+      "a, b, d and e only",
+      "All the five"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) All the five"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "In Sternberg’s triarchic theory, the type of intelligence that involves the ability to think critically and analytically is called",
+    "options": [
+      "componential intelligence",
+      "contextual intelligence",
+      "crystallized intelligence",
+      "experiential intelligence"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) componential intelligence"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Who among the following has given Regression Argument to support racial differences in intelligence ?",
+    "options": [
+      "H.J. Eysenck",
+      "M.W. Eysenck",
+      "Jensen",
+      "Burt and Vernon"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Jensen"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Creative thinking is a combination of flexibility in thinking and reorganization in understanding to produce _____ and _____.",
+    "options": [
+      "new ideas; solutions",
+      "new ideas; conclusions",
+      "innovative ideas; conclusions",
+      "innovative ideas; solutions"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) innovative ideas; solutions"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Which of the following components of creativity are scored in the “Picture construction” sub-test of non-verbal Torrance Test of Creative Thinking (Non- verbal) ? a. Originality b. Elaboration c. Fluency d. Flexibility Codes :",
+    "options": [
+      "and b only",
+      "a, b and d only",
+      "b and d only",
+      "a, b and c only"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) and b only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "The fear of one’s own potential greatness and the ambivalent feelings toward greatness in others is called",
+    "options": [
+      "Propium striving",
+      "Self-exonerating mechanism",
+      "Fluctuating asymmetry",
+      "Jonah-complex"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Jonah-complex"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "The degree to which variations in environment can affect the development of individuals with the particular genotype is",
+    "options": [
+      "Canalization",
+      "Co-dominance",
+      "Reaction range",
+      "Ritualization"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Reaction range"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "The field of Industrial Psychology was created/developed by",
+    "options": [
+      "F.B. Taylor",
+      "H. Munsterberg",
+      "Elton Mayo",
+      "H. Mintzberg"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) H. Munsterberg"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "A procedure that provides information to the learner in small steps, guarantees immediate feedback and allows the learner to determine the pace with which to complete the task. It is called",
+    "options": [
+      "Auto shaping",
+      "Chaining",
+      "Programmed learning",
+      "Continuous contracting"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Programmed learning"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Behaviour modification by the application of operant conditioning consists of the following : a. Token economy b. Punishment c. Time-out d. Withdrawal of reinforcement Codes :",
+    "options": [
+      "a & b only",
+      "b & c only",
+      "a & d only",
+      "a & c only"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) a & c only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "According to self-determination theory ______ and _____ form the basis for intrinsic motivation.",
+    "options": [
+      "competence ; relatedness",
+      "competence ; autonomy",
+      "control ; autonomy",
+      "control ; competence"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) competence ; autonomy"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "An act, that helps or is designed to help others regardless of the helper’s motive is called",
+    "options": [
+      "Prosocial Behaviour",
+      "Altruism",
+      "Nurturance",
+      "Social obligation"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Prosocial Behaviour"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Difference between what one can accomplish with or without help is called",
+    "options": [
+      "Zone of proximal development",
+      "Resilience",
+      "Identity fusion",
+      "Transition"
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) Zone of proximal development"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Punishment given frequently to young students leads to",
+    "options": [
+      "improved interpersonal relationships",
+      "desirable behaviours",
+      "better academic performance",
+      "fear, anger and worry"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) fear, anger and worry"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Persons with genetic “markers” for schizophrenia have a physical vulnerability to the disorder but will not develop schizophrenia unless they are exposed to critical times in development. This is according to",
+    "options": [
+      "Biological model",
+      "Social learning model",
+      "Neurobiological model",
+      "Stress-vulnerability model"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Stress-vulnerability model"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "The influence of surrounding environment on perception is called",
+    "options": [
+      "Hoffding function",
+      "Priming effect",
+      "Law of Pragnaz",
+      "Context effect"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) Context effect"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Long Term Potentiation means facilitation of synaptic transmission following :",
+    "options": [
+      "High-frequency electrical stimulation applied to pre-synaptic neurons.",
+      "Low-frequency electrical stimulation applied to pre-synaptic neurons.",
+      "High-frequency electrical stimulations applied to post-synaptic neurons.",
+      "Low-frequency electrical stimulation applied to post-synaptic neurons."
+    ],
+    "correct_index": 0,
+    "explanation": "Official PYQ answer: (A) High-frequency electrical stimulation applied to pre-synaptic neurons."
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Which one of the following is NOT a mnemonic device ?",
+    "options": [
+      "Method of Loci",
+      "Method of reinforcement",
+      "Categorical clustering",
+      "Pegword system"
+    ],
+    "correct_index": 1,
+    "explanation": "Official PYQ answer: (B) Method of reinforcement"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Sensory-specific satiety takes place in",
+    "options": [
+      "Papillae",
+      "Thalamus",
+      "Nucleus of Solitary Tract (NST)",
+      "Insula"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Nucleus of Solitary Tract (NST)"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "The different schemas had an impact on social cognitive, which refer to a. Persons b. Groups c. Roles d. Events To get free NTA NET study materials send\"JOIN \" Via WhatsApp 9339100300 www.aifer.in 279 Codes :",
+    "options": [
+      "a, b, c only",
+      "b, c and d only",
+      "a, b and d only",
+      "a, c and d only"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) a, c and d only"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "McClelland’s theory basically focuses on _____ needs whilst Maslow’s theory focuses on _____ needs.",
+    "options": [
+      "two ; four",
+      "three ; four",
+      "three ; five",
+      "two ; five"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) three ; five"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "The scale values of the attitude statements, obtained by analyzing paired comparison data following Thurstone’s LCJ, would yield",
+    "options": [
+      "Nominal Scale",
+      "Ordinal scale",
+      "Interval scale",
+      "Ratio scale"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Interval scale"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Which one of the following can be used to find the scale values of attitude statements, when method of equal appearing intervals is used ?",
+    "options": [
+      "Mean",
+      "Standard deviation",
+      "Median",
+      "Quartile deviation"
+    ],
+    "correct_index": 2,
+    "explanation": "Official PYQ answer: (C) Median"
+  },
+  {
+    "exam": "UGC NET Psychology",
+    "year": "PYQ Set 9 (2012-2022)",
+    "question": "Fill in the blank with the most appropriate alternative. It would be desirable to carry out the factor analysis of attitude scales obtained by method of _____.",
+    "options": [
+      "paired comparison",
+      "equal appearing intervals",
+      "successive intervals",
+      "summated ratings"
+    ],
+    "correct_index": 3,
+    "explanation": "Official PYQ answer: (D) summated ratings"
+  }
 ]
