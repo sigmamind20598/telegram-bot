@@ -45,10 +45,12 @@ def main():
     with open("questions.json", "r", encoding="utf-8") as f:
         questions = json.load(f)
 
-    # 2 questions per day (60 questions = full 30-day cycle with no repeats!)
-    day_num = datetime.now(timezone.utc).timetuple().tm_yday
-    idx1 = (day_num * 2) % len(questions)
-    idx2 = (day_num * 2 + 1) % len(questions)
+    # Use GitHub Actions run_number (increments every run, zero repeats even on same day!)
+    # Falls back to day-of-year when run locally
+    run_env = os.environ.get("GITHUB_RUN_NUMBER", "").strip()
+    step = int(run_env) if run_env.isdigit() else datetime.now(timezone.utc).timetuple().tm_yday
+    idx1 = (step * 2) % len(questions)
+    idx2 = (step * 2 + 1) % len(questions)
 
     post_quiz(questions[idx1], "Q1")
     post_quiz(questions[idx2], "Q2")

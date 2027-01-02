@@ -22,4 +22,5 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: "@sigmamindlab"
+          GITHUB_RUN_NUMBER: ${{ github.run_number }}
         run: python bot_post.py
